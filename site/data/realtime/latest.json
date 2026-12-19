@@ -1,45 +1,45 @@
 {
- "updated": "2026-12-19T10:14:32+08:00",
+ "updated": "2026-12-19T15:59:47+08:00",
  "source": {
   "name": "台灣電力公司｜各機組發電量即時資訊（含外購電力）",
   "url": "https://data.gov.tw/dataset/8931"
  },
- "time": "2026-12-19 10:00",
+ "time": "2026-12-19 15:50",
  "units": 157,
  "by_fuel": {
   "gas": {
    "cap_mw": 23606.2,
-   "gen_mw": 11949.5,
+   "gen_mw": 14784.9,
    "units": 37
   },
   "coal": {
    "cap_mw": 10258.6,
-   "gen_mw": 5550.1,
+   "gen_mw": 6354.7,
    "units": 16
   },
   "cogen": {
    "cap_mw": 627.3,
-   "gen_mw": 592.1,
+   "gen_mw": 587.7,
    "units": 1
   },
   "solar": {
    "cap_mw": 15525.9,
-   "gen_mw": 2540.6,
+   "gen_mw": 771.6,
    "units": 12
   },
   "wind_onshore": {
    "cap_mw": 3279.4,
-   "gen_mw": 2453.6,
+   "gen_mw": 1479.2,
    "units": 21
   },
   "wind_offshore": {
    "cap_mw": 907.7,
-   "gen_mw": 831.9,
+   "gen_mw": 518.6,
    "units": 4
   },
   "hydro": {
    "cap_mw": 2115.7,
-   "gen_mw": 247.4,
+   "gen_mw": 340.4,
    "units": 52
   },
   "storage": {
@@ -49,25 +49,11 @@
   },
   "other_re": {
    "cap_mw": 68.0,
-   "gen_mw": 33.3,
+   "gen_mw": 31.0,
    "units": 3
   }
  },
  "history": [
-  {
-   "time": "2026-11-21 05:00",
-   "gen": {
-    "gas": 9617.5,
-    "coal": 6616.9,
-    "cogen": 539.6,
-    "solar": 0.0,
-    "wind_onshore": 2575.5,
-    "wind_offshore": 800.1,
-    "hydro": 183.1,
-    "storage": 155.1,
-    "other_re": 19.1
-   }
-  },
   {
    "time": "2026-11-21 10:10",
    "gen": {
@@ -725,6 +711,20 @@
     "hydro": 247.4,
     "storage": 0.0,
     "other_re": 33.3
+   }
+  },
+  {
+   "time": "2026-12-19 15:50",
+   "gen": {
+    "gas": 14784.9,
+    "coal": 6354.7,
+    "cogen": 587.7,
+    "solar": 771.6,
+    "wind_onshore": 1479.2,
+    "wind_offshore": 518.6,
+    "hydro": 340.4,
+    "storage": 0.0,
+    "other_re": 31.0
    }
   }
  ]

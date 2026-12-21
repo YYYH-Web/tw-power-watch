@@ -1,6 +1,586 @@
 {
- "updated": "2026-12-21T08:56:49+08:00",
+ "updated": "2026-12-22T02:17:19+08:00",
  "items": [
+  {
+   "title": "New Data Center Load Saving All Customers Rates? CenterPoint Energy Sees $5B Possible in South Texas",
+   "source": "POWER Magazine",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWHJsWWg1SUx3X0Ftbm43UllQb2JGRjl1NjFSdHQ4dGxYMGRfR1EtVldWSFdyTmVpR29kSGFtQmh1Z0Z5aFNScGl2NW4wRmg2aUREaUUzcVd0RTRqY3p5eHh3MndXanJCcVJDR09JM1BBU0x1ZVNvUW5hTkhQb2JoLTduWlFVdzY3VDN5Q2lWR1BUUkZjdUhIbTZpUEZuRXIzcEpDREJkNVFRdENOU2NEQVVqc0NxMlRaajU3UExyZ2taZw?oc=5",
+   "time": "2026-12-22T01:57+08:00",
+   "category": "intl",
+   "lang": "en",
+   "summary": "",
+   "image": null
+  },
+  {
+   "title": "Americans voted to stop data centers. See what’s happening instead.",
+   "source": "The Washington Post",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVjFhM3BJN2ZHbTlVeHpHY0ZqSWQycGhTeXdmaVE3aE9ONmgwRTU4aUNwdVRkUWpzWmxUbzNzNWRZa290QnFBV2tXa1F5V2ptem9YOC1fTktzYktPR095ZlFlY0ZhQUJKRzU4cTdZekhhRXU3WndfYmtvTWdvMXUyNlFndy1kZnozSEp1dXFlTTBCZ1JsaGlTSDBod29DNk16REpMemptSllCckFSZ1c5SW94cWFiZkg2dHFwcWVEV1ZjQQ?oc=5",
+   "time": "2026-12-22T01:30+08:00",
+   "category": "intl",
+   "lang": "en",
+   "summary": "",
+   "image": null
+  },
+  {
+   "title": "Trump administration orders Sherco coal plant unit to keep operating beyond planned Dec. 31 closure",
+   "source": "MPR News",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaXdEUUdLaFRvMmR1SHh2X1l5aXBNSXVpVlJDcXJ1MlJMaTU5bldvdkc4U2VMdW1xU1ZjaGxQekxMMS1TaTduakt5emxld3hyRkUtSEZNbkt3YnBWRzFUS2xPVXNMcFlPTDNFU3pCaHhZT2tOSTEza29md1hqVUV4akU5b0FEOFBRLVFlS0U1OG5UcUlPQ0xfVXptU3BmSlY0NGhYcVBUcw?oc=5",
+   "time": "2026-12-22T01:00+08:00",
+   "category": "intl",
+   "lang": "en",
+   "summary": "",
+   "image": null
+  },
+  {
+   "title": "PJM Warns of Outages by 2027 as Data Centers Strain Grid",
+   "source": "the Electrical Distributor magazine",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeDN0Q2tJd1ZhMUU1WE1vZTFWeEE4bi10MkNVMTVmeXNoSlN4QlhVV3A2M05vd2JDNm5Zazl4NzE0M1VuRElacU1mX0YwUUYzeEdueFdEWWRCTkNMaEptRENPQlVUTjNqODZsQ3pvYUZuNHJHUnFtU21kODVLTmVoajRB?oc=5",
+   "time": "2026-12-22T00:43+08:00",
+   "category": "intl",
+   "lang": "en",
+   "summary": "",
+   "image": null
+  },
+  {
+   "title": "‘Reliability Crossroads’: PJM Warns Load-Shedding Risks from Data Centers Could Emerge in 2027; 13-State FERC Complaint Seeks Grid Control",
+   "source": "TD World",
+   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQbDRCRFVMcEJyWTc5MHhQVkVzOXZwYTBEdS1VOVFOcm5OQUNQSWN4WkJ5ckRZLU44THhjSkJpVThVd2dwZ3poVl9tSVdDWWVxU3lBRVFxa09YRFhlRlJJdU1LSGEydVI4emZIdGRkQVlPbnpHNkhQSUlpOVlOcUlENDR4TlJmNGlXUEJVLXo3YUctQ2xyYWdYVXNhYzc1dTdtME9Bd3h0ZHdtcXdRU2NpQXdTclVWOFhxN2ZyRkdXc2t4MmVaY1phdndRb2NlSWNOQ3l1b2hiRWsyaTVaOHltM2ZuZlhVdEJtYzhndFBaMjNoblMwUHNCLXgxeW9NbnFkZjVLQlJyVTB0YlU?oc=5",
+   "time": "2026-12-22T00:30+08:00",
+   "category": "intl",
+   "lang": "en",
+   "summary": "",
+   "image": null
+  },
+  {
+   "title": "【總監獵巫台電包商大翻車！公關公司發聲明切割】 （#大表哥）",
+   "source": "Facebook",
+   "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxPY3k3bWZvVmdGWXFkSkhlTHplaTNEdDJZanNvWXpieXI3QUNNUmNyZnRPc1V0ZkprQVFpUGE2dDczZFdadmh6REpzMllEMXFZdS1RYUF0T2lweXphUWp4SGRJV3pFdXBvUWhHTmxEcDVTbWZoU09RcVp2cjBvUmpmMUMzSmM2aURueWJ6YUdNSGNZWHg3MDk4TTlCX1E0STc1OVljMzB6WGZxS3pZUFRfV0IybjJBVkwyaVBub3VMM09lTTRZbEI4aHNQT0k5MjhrbTF4blJEUHRlSTJQV2RDQlhVYXctN3BsSTlrUktpOUpGQzAtQ2F2aTl3T3VIUEVKTjZUekRaVXU5azkwYURERnJjNjluZkwxQVc0aUFGVWhSTmN0RUVwTWYxYVNwMkRfa1l2Y2RJcWVlOFo3aHdvbUk4OFg5ZFdVOXBQQjRDOGlZWUVCQ0x4VU5TNmlTbFpabzIxUkd4MV9KUTdvN0RDenBoNVRiajJHS2lLdnpn?oc=5",
+   "time": "2026-12-22T00:19+08:00",
+   "category": "power",
+   "lang": "zh",
+   "summary": "",
+   "image": null
+  },
+  {
+   "title": "Here’s why your electric bills have gone up so much, like mine have",
+   "source": "The Washington Post",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbTByZ0QzUnRBSFRsMnF5RFNqaWZVbVNCWGF2Q2ltamtzQmdKUGZJQm5lT3o1bXJWM1g1TGQ5QzhrSEtQRHZDUTdDbFJ4ZmV5Nno1T1otOFdKY1gxaXgzQm4xZnJfQXFUaTZ5Yzg1MzFlY2pOOHBZMFB3cHh0OGpZU1J6NmVhMWhEUzhyZXFFd05XTDhnRElHY0RKNy1Ec3prREZVRWk1SVVZV0o2NDN2TUFPWHZSQQ?oc=5",
+   "time": "2026-12-22T00:11+08:00",
+   "category": "intl",
+   "lang": "en",
+   "summary": "",
+   "image": null
+  },
+  {
+   "title": "AI巨頭又開始搶人了，這次是能源專家，年薪最高近50萬美元！",
+   "source": "鉅聞天下",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBoZ1ZoNEJKMExDSEx1eHFjbnBaVDRYM2ZwemlKMllFN21kNEljbDhVRkQwb0pvaDlSZDB0dEg3NktGTlc2QlFzSnNYOE5GT3dYY19UME11b0ZBcTZjVVE?oc=5",
+   "time": "2026-12-21T23:54+08:00",
+   "category": "aidc",
+   "lang": "zh",
+   "summary": "",
+   "image": null
+  },
+  {
+   "title": "Louisiana Approves Massive Natural Gas Power Expansion to Fuel Meta Data Center",
+   "source": "Natural Gas Intelligence",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOR3E0a1BmN041QTZmVzc3RWxDXzJQcDBueHhfNEpzelFSd2JhNTRvcGNGRzBXbGVVYktDSlR2ZjBKMGxPcjdwZHVvNUVSVDJPd1lYN01vbmh0Ync0OFU0R21zQzdTZTlaNzlHSUVYX3hvc081RlZoLTBJSmNpd0VEbmpvbjZWSjJSNF9Zdk13YVRJS2JsdnZBU0VsbGU4UHRvT0JiWEVLQ1VTaFRERHMtX1hUcVliZWNF?oc=5",
+   "time": "2026-12-21T23:54+08:00",
+   "category": "intl",
+   "lang": "en",
+   "summary": "",
+   "image": null
+  },
+  {
+   "title": "Britain’s AI Ambitions Have a Power Problem | Opinion",
+   "source": "Newsweek",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4xQUtqQU5vRjQwR1ZFbEpIaTlmNGpVeUZwS29VcnVhNk1jdnhmVE1HR3p4bWM4aC1ZMGg4bm9EV1p4TzhCTmVDcVFodG1FaVNad3pfVkg3aV9hTlFTV3gtdUxjdFJFTDUwSnVzSmtUVWJmVDkxV0Q4?oc=5",
+   "time": "2026-12-21T23:54+08:00",
+   "category": "intl",
+   "lang": "en",
+   "summary": "",
+   "image": null
+  },
+  {
+   "title": "公審「台電測量員是匪諜」大翻車！奧美總監道歉了：撤回對您身分的疑慮",
+   "source": "Yahoo新聞",
+   "url": "https://news.google.com/rss/articles/CBMitANBVV95cUxQcV8wblJPTmhuSW1zeEl5Q0REdU9IbVV1WDA1MGVqR0ZTRXphU0YyUFZiOEZ2MExqaTgtTmFZODZiQ1hLYlRrZnFSTHFLTUZzbDdpc3pYRF9YQVU1TVA0bzdwUTI5cGxITnE5dmxlUmZUQ2dlYm81eVI1YV9IdUxNQmNYR01uVFpmQTZRai1BWkRfR1BVblVfQ1NDV0NhU0F1di1oa1VvYkp6Uk9qWC1XRDNBTW1qcWUwVXp4Vml1UGJsMEJBd3A3c0pLcE42Q2p2WDRpSTVaSXpQU0F3Slg2aGxKWGJhUlQ2Q2d3T0ZGTmFoV1hvOU1sNWp0dGszTThwdnNxTE9wN3VjNmpQRzVtVHI5MVdvZ3d5YTk1YmM0bVM3eVBPN0pBRHRDSVViZ3N3VTFvVmlzcTQwa1BzM3hsZ2QxT3IyalZRMnBIM0FYbHlmaHZqdVdyemcySFE0WWp1NHZNUEo3RXJpQ0tudkx5ZlgxQnNhWWVCR2tpbUFJNktGOW9ta2twX1FKZVYtWTVqRlBpTGFuYkNfR3VNQW9YdWFIQnJkUUtlNGVjMmlxT19EeEtv?oc=5",
+   "time": "2026-12-21T23:38+08:00",
+   "category": "power",
+   "lang": "zh",
+   "summary": "",
+   "image": null
+  },
+  {
+   "title": "歐洲太陽能十年暴增四倍 電網塞車與負電價重擊收益 - 商傳媒",
+   "source": "商傳媒 - SUN MEDIA",
+   "url": "https://news.google.com/rss/articles/CBMiiANBVV95cUxQRFFaNG9LRzEtemtQem81OHRHUWwyd29OeXdlUWJnTXVETlhHdW54dVVINkJMVHhlc3Z4SFBHRFBnU0lLekdPaWJLcmMwOHZ0dVk2X2dFYWxzc1Fxc3VlT2JOaEVQYjN1a3U4TV92dUN5WmNEbXhGUUdER0lRVXpIUHY3cWZFdzZaR2ltN1lHeEdzQ2g2Q3ZnSnh6cmRJNjhEZV8xVFpJR1g3NjEwUURTTHNTZV92SUdjam9IRWpLd25TYzZpY3ZpRTF4UDMzN1hLdmluUzU2a2ZmSVRZcHVKQzE4U1JnbFZUVTQyMVFjdUp6SDJOcTRKMmFKclZ0aFRfX1JDcmpvcFp1UVNwV2ZMM2tjMkZfeFRmbENscnVVbVY5ZHJLMzZrWkZ4RlJTSV9HMFZDVG5lTERxZGFMZVQtaUltVF93LWNpYVIta2x1djRlekpEUHBOb0ttN0dMeGxJcW5RbnJyMG5hQjQwYWw0RHhGcVpyazMwamRFYVRjMUNlaENQWWtnMQ?oc=5",
+   "time": "2026-12-21T22:57+08:00",
+   "category": "power",
+   "lang": "zh",
+   "summary": "",
+   "image": null
+  },
+  {
+   "title": "台電測量員遭質疑是匪諜！奧美集團發2點聲明 總監道歉了",
+   "source": "東森新聞",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBlbk9La0h5YmVMLVdSQTY4Tmg3TENpSjVMOW5kamJKQm92RDQ1N2ZxY29XVXMxaXdncTRjTFNRV2lRa0tRR29vOWc0MG1MRjVxQjlJdA?oc=5",
+   "time": "2026-12-21T22:41+08:00",
+   "category": "power",
+   "lang": "zh",
+   "summary": "",
+   "image": null
+  },
+  {
+   "title": "奧美高層遭爆獵巫台電人員！集團緊急澄清：不代表公司立場",
+   "source": "Yahoo新聞",
+   "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxPemx1MF8tbjdENnV3OXJtQUFrdm0tTnJhajdleHowTUd0T3hpYk5hZTZVeTd2T09GSmkwMGN6UnVmczFuN2ZzYTRKeXdEcjRRalc0WlhWaUZNV3dwXzdLMnI5R0JURHBUQ3pwcmk0SlI0Yy1sb3pwakV5bTVnTS1Fb055ZTAweko3RVl4NFpabU9LN1NnSWctRnROaWRoa0VQekp5RDJWVUowYXEzMnhraE9xMHpJZEg3MVowU3NIdGk1UUhOSFZVOVF0R1ZYendTSVFkTXRhblhRN3Ywa0poelRlSm4taDdXS2VDamNPTW8zODZpUWhBNHh6NF85ajRKWmR0MTFTUzBvNUhPR1VFTGZtYmNxTVJUNFFBcWlmQzBIZ2p0Z1o3S1VQWkV6VUQzS0lsX2FxM1hRNWt5T1BZVzR3a0ttVk9aM0hNMWlIVzVUcTMxcjJ5MTRXSVBzVzhCemktQXBTTTg1Q3pVb1RjazZiYWgweWhUTTJQZlB4MkRuZw?oc=5",
+   "time": "2026-12-21T22:11+08:00",
+   "category": "power",
+   "lang": "zh",
+   "summary": "",
+   "image": null
+  },
+  {
+   "title": "3 US Utility Stocks Retail Investors Are Watching for AI Power Demand",
+   "source": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMFNqQV9ydy1jVTdFejE2czhYUUM3Tk1NUnhvUHhtdF9kSU9tVE5SVnUyS21oU1dFanNXbktaSmh1V1d4elp0ZDh4QnZkQTM2Y3NnZ0l3RU55WHNPRjNGSm1fdmpvTmNrS3ZtLTJlVVQwajVRLTc4WjI0TWxwZTFDZC02bjF6OWdQNkVR?oc=5",
+   "time": "2026-12-21T22:08+08:00",
+   "category": "intl",
+   "lang": "en",
+   "summary": "",
+   "image": null
+  },
+  {
+   "title": "偷拍公審台電包商大翻車！女網友遭起底是奧美總監 公司急發聲、本人道歉了",
+   "source": "鏡週刊Mirror Media",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9IVTJrZk4zcTduYnV3czdwbThlNWYxUnR0YzhsdWowc3NwblM0ME9NcG5fRExYS2Z2anVVOTRwcTJvcWlmWW1Zc1lZcVQwajNEOTlyU2hGTDhZYWc?oc=5",
+   "time": "2026-12-21T21:41+08:00",
+   "category": "power",
+   "lang": "zh",
+   "summary": "",
+   "image": null
+  },
+  {
+   "title": "AI Doesn't Just Need More Power. It Needs To Waste Less Of It",
+   "source": "Forbes",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQV0ZEVXRPbmw4Y1dpaWtmcnJ1anVzbS1kR0pRVjVzbG9GVEVvVHFFRTFnRDVOSzFacXZSWi11NE9HdUx4S1pCWDVtWnVNeWJ0NzNPa2t3WWRTUnNyM24xaDZHN2lrZVl1aEJ0WGo4OXFzMEs4TVRWcnhvT2hLYjBkRzRXeTJSNjZ0dlNhRTJyNkJfMkNTWmZwMV91TDUwai1YbVZFUl93X1hNaDdVeFE?oc=5",
+   "time": "2026-12-21T21:41+08:00",
+   "category": "intl",
+   "lang": "en",
+   "summary": "",
+   "image": null
+  },
+  {
+   "title": "慢飛天使報佳音台電台中區處喜迎「2026十方感恩列車」",
+   "source": "Yahoo新聞",
+   "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxPTWZTcTFhZWpMbTN1WUpsdURsNHl3X1hyckZESEdCbmRkM1hxLWtSRUtUUTRjYVJYaW1LNU5CbHRyS3JEVVFaSzBieF9RZk1TcU9DZ0xTQjJhWW15RkhvX05rT0dWQlY2elNfUVBnbmxzNE1kckdKNUVjT0loMlBEREFfbmF3TjlKempQQUkzYUZJRmtvdnI0U1dQSHhNczJXekRmd01ueGtyNTg1cnM2XzlSa25jdGZpQ0pZNExNR0d5ektEQ3hQY1Z1bzBTZlFmNzdQcTBSbU95Yk1LYkdFaHhKYVVaU0lpQi1USkVlZWw3SEhNRlV1bm1RSnotWi12NXgxSDRmN01tYVRnMVpxY3dvQWplQ19HcTJxWFFLVnlpb0t6Tm9DaDA5ZXNGYkpnQmZGX0J5ZkQ2ZjZvM2Qxdko2aVNOdUg2NXNBcnF5VW1CN2Fmd3c?oc=5",
+   "time": "2026-12-21T21:38+08:00",
+   "category": "power",
+   "lang": "zh",
+   "summary": "",
+   "image": null
+  },
+  {
+   "title": "年薪近50萬美元！AI巨頭爭搶能源專家，電力成算力擴張新瓶頸",
+   "source": "BigGo 財經",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE10YklCcFc1V3lJTTNzOWNhZVlyemlPcmJYN1gzSHhmbWRCZjhVOTIwUkRsV3NHcDZJQXhxYWVnSVZQVlBvd3F2SnNDWXVSRTlld0JfUjRVY2NuV1IzWUJDQlBGUm0zSlkyS19CamtUc0FQcjZfM25wQTln?oc=5",
+   "time": "2026-12-21T21:35+08:00",
+   "category": "aidc",
+   "lang": "zh",
+   "summary": "",
+   "image": null
+  },
+  {
+   "title": "公審台電工程人員被炎上！總監闖禍終於道歉了 台灣奧美急發聲切割",
+   "source": "Yahoo新聞",
+   "url": "https://news.google.com/rss/articles/CBMisgNBVV95cUxOdklWbmhaLXNOM2hBMXJnb2NFUXFjTHBpbzYyMGtOd09wU3hzakVXRFdER1p4RUlnZ0p4QTl1Und5U1RUV1NNaUJseWh4M0oyakxLT0s2b0RVM2JCZVZCOUhjdFdMSHhzTWVWa2t2X0tybzBJN21zdjYyQzY2WGlKanJJUFdtUkl4STNTTHFTWlZhM2d0OHZVN1ZQVkExUUZ5d3R6ckYySnVROEkzbWFNMFV3WWFqaXZ4SHU3QTRFYTM2Ty12V2Zka0xPdXgwRW1ncVdIRFlXU1NYcjRMNmVZVjRaRXFUUXZNaVE1UG9NWXRRVjZtZ2pxcUJGZ0RsR2VveXcxZnR3TFRwYUd4ME9tTVRpazVQbGdPdUJYQVlnQ0hlZDRfZU9kM3FvX0t0aG5tWmtKZDZ5YmRrSl9xbEMyMHk2VEpfTU1KQ1VUbWxTNHNhME1EeXd1M3ViTW1VMm1TWnQ3TF81cVhfUzA3Y0RkdmFFVS1fRlJTSHQ0MzhlT0U3SlFUN1hnOEJyYVdMcHZXN0sxVHcydzFCWm85bWVwWDhiV1NLZVVQSUV1cFBmVVZpQQ?oc=5",
+   "time": "2026-12-21T21:29+08:00",
+   "category": "power",
+   "lang": "zh",
+   "summary": "",
+   "image": null
+  },
+  {
+   "title": "AI重心跨向能源！Anthropic火速入列納指 專家揭4大核心供應鏈被帶飛",
+   "source": "鉅亨網",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBzMXl0bUtBUlBQUHR1X3hRZ0FBVEs1MlFPMWwtVVdsdWluSkdrWVFYR09rMll5TDB6WHEtSXI5dUdhX2IwQUdUX2pYRDFyWU0?oc=5",
+   "time": "2026-12-21T21:15+08:00",
+   "category": "aidc",
+   "lang": "zh",
+   "summary": "",
+   "image": null
+  },
+  {
+   "title": "總監獵巫台電測量員當匪諜公審！奧美發聲明：不代表公司立場",
+   "source": "TVBS新聞",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5MRTJON3hNS0NVczQ3SVY4Y0lYYldlbE1zb28yS0tIcl9ZQkFBbk1ldXFfVmVadDJrMTE4NUh5djlad2ptOXYydnJ3aHNrYXM?oc=5",
+   "time": "2026-12-21T21:13+08:00",
+   "category": "power",
+   "lang": "zh",
+   "summary": "",
+   "image": null
+  },
+  {
+   "title": "總監獵巫台電包商大翻車！公關公司發聲明切割",
+   "source": "ETtoday新聞雲",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1CY3R5bVZha3dCMkV1dmo3akYyMUlERTh6X0dKaVpPZ0dWQkcxaHhpcHpncFhMZk9yTXVqbkFVdXZMNk05MGFwaFA4aFhLUk4zYUpNWFZsSmdNRTBZamfSAUtBVV95cUxQdmtIVzRaNElNRzJTU2t6anNzV3diZVV5bFN1eVU4R0E4Wk5PUGQzeDcyMDlDV0FLQW1sdVRPMGFaN1IwTkZJMkJXZjQ?oc=5",
+   "time": "2026-12-21T20:59+08:00",
+   "category": "power",
+   "lang": "zh",
+   "summary": "",
+   "image": null
+  },
+  {
+   "title": "【即時新聞】輝達(NVDA)等巨頭瘋搶能源專家，AI算力引爆31.6兆美元基建熱潮！",
+   "source": "CMoney投資網誌",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYlIwZG8zblhZTWQxaFQzdWVpd19hWTNtMzZrQVR0WmVXLXctSFFOalU1MmhzUEFsTWtMQ3RyRUt5bXh4Y2Fib2pWb2ZUb0ZQR0ZyS3hURlZ6Z2ZabHZ1VjUyY3FZbGJBNjg1clpZWVRHdHg1TklXWm15MHVvZ2pPV1Vldnd2YlYwVDNYemd5Qnc?oc=5",
+   "time": "2026-12-21T20:59+08:00",
+   "category": "aidc",
+   "lang": "zh",
+   "summary": "",
+   "image": null
+  },
+  {
+   "title": "奧美總監公審台電包商大翻車 彭華幹譏：生活常識零分？",
+   "source": "中時新聞網",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0zbTBGLXBaOUZoMFd4TE5UZ2VaZDNBR0JLNTRSRFdXaks0TTlVcEJNbEFBbmVINkZzaVNudVVDaEV5ZGVnMTVqSFFVWFMzOGVYRHJuenh5SFQ3YlFGc1JHS2xnLTFaOFZBNjV6OHRR?oc=5",
+   "time": "2026-12-21T20:56+08:00",
+   "category": "power",
+   "lang": "zh",
+   "summary": "",
+   "image": null
+  },
+  {
+   "title": "公審台電測量員是匪諜！奧美總監「歡迎吵架」大翻車 今坦言臆測聲明致歉",
+   "source": "知新聞",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5NRjBxRjZ3amNTYU93VWxoVGoxVzBEaUt1VVZnak9TSG1fVlozSWpMUGdsdFhMckdtTnEydTZ6QnhlVk9WNlB3d0RhWUwzc1BJZkZXd084dzRCem9OYll0QnlubnR0anB2d3lVTnJPOA?oc=5",
+   "time": "2026-12-21T20:46+08:00",
+   "category": "power",
+   "lang": "zh",
+   "summary": "",
+   "image": null
+  },
+  {
+   "title": "總監公審台電人員被炎上！網傳接16億元「沈伯洋包案」 台灣奧美發聲了",
+   "source": "三立新聞",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9FeGlBX3h3djl3cHQ1Z0VjVXV2eFA3WEItemNPUVNGRkN3QzBYdTBJZTFyYmFIYjRxeWg2eFVEWU5lcGhZZEhEUNIBTEFVX3lxTFBjSHR2Z0dwTE02UGVtVlR3a2lielhTTGxlcEdWSDlIVXFfVUJ6Z0t5ZmxfWHlVTVJTdUpPZEVSdnlTZ1pLN3I5OUVLems?oc=5",
+   "time": "2026-12-21T20:44+08:00",
+   "category": "power",
+   "lang": "zh",
+   "summary": "",
+   "image": null
+  },
+  {
+   "title": "企業綠電需求連2年上調2035年要833億度 電子資訊業等不得",
+   "source": "Yahoo股市",
+   "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxOVDlPc3B4cUNHRktpT3hlTGZsWTdDY3F1Nm1wQ2RGNWtkeUZrcWFCNUgwMjVKd3A5WlZGRTlmcXpoSjU2QkU5NWw2UWhDUzRvRDFpWE54OXBBVEtfRnBBNTZpTzRBeEZRTFNwbDFVend4elBUWVNSNF9SZTNzSDJLVGtONm1SSldKNTZ4UWNudUtBbF90YU5pQ2lEQ0E3X2h2MDFpOVRCWTRxVHpidlVPTHJhdDduNmpJNTJ3UkZ6Y2tLQlFzbm5EbmdHcTlNeVRfVW9Oc2FESmlTM0pPNVFOcTE5ejdYRmtZemlrazBTbUxNMmNrRUdFdFh2T01HSEpKaGkzdGxnX3VweWRYRl9oeUxUQ25TQU9sa2xES29nclY2UHl3c2J1ajhmcUl2OUNFYzlMNmZtZnp4RXNCSE1oWTF0UHctc0tobG1kQ2RMLTRMZm85R0FYd1E3Um91R0dMYm13VmUtRDdjd0RpY09N?oc=5",
+   "time": "2026-12-21T20:37+08:00",
+   "category": "renewables",
+   "lang": "zh",
+   "summary": "",
+   "image": null
+  },
+  {
+   "title": "企業綠電需求2035年估達833億度 經濟部：較2030年增68％、電子業最迫切",
+   "source": "Yahoo新聞",
+   "url": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxOQks2WnBFZ0hiZUNncVVFSTNuNFJhc2hfdV9fMU04bTc5ZExXY3I5NDdkV3dpUDZiZTlvSWhSZHBCd2NFZExRei1zRzRPMzJlV0Q4LWljNDhpempwb19qUFNWMWxDUUhjZndUdDFGa1RsMVBkeTlyT3hKblFuQy1HVnFVOTB6SnFJVU55Z3k4R2NSQ2lnR3ZEZlBScjViN0U5VnFPWU1xaS1oY2RqcjZOcTRQVXN1bm5yYm4xQWUwZHBMRjhBUm5GNGZRSE8wY3d2WHBDOHNlOHhXeGpkN3RTSDJ4NmlKSmVSV2ZZRG9ubWxKWksxdkpwS3RJZnM1Q1hrQ21fZlR6aE9yWEFPM2NRdVpCTHl5YWVNZmNHVkRIVVdMdnIwenE3UV9OWS1ocTJ0RzVhT0NfbEZRUlBCUjlpRS1wbzQyUk1tWmxVUF8xdEJVZDAycmdEVG1vMUEwREZWVldGOHFzRnVyQ0tqR21CakxlLXRRMGRkeThEVg?oc=5",
+   "time": "2026-12-21T20:30+08:00",
+   "category": "renewables",
+   "lang": "zh",
+   "summary": "",
+   "image": null
+  },
+  {
+   "title": "桃竹苗分署邀企業辦訓布局人才培育 AI、淨零課程補助最高80%",
+   "source": "LIFE 生活網",
+   "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxOR1dhZmhZMjEzVllCZEM0Q0lMSnMwWGlVR2Nxai1GLTV3WnEyQnhRYmxjeHAxcTVhbWpfNXF2NnFJUEhUSGtqUk5LNWVCMXFzMnVBUlZzVmhKdHpOc0ZwM3Z2a29XbV9hbjU4SkYwRFRPX0pVeEI2Q09EdWk1Wk9iNVc3aGl0S1VLNmRrZFBOYVdwb2Nob0JTN25aTnFwalZYUllwbVRLTjdDcGdXS0hqVWRKQzBJNWNiSVRYclA5UU91WVZFcFNlUUxkSGtVMF9Hcl8yUzd1ajlmQkFjOTlickpZOEtFRWRDZ256Qy0tTWw5LTZiNXFfQ1F3U2RkM3YxUTNvcXFiNzRLYXNfcDZRV3phZ2h1VWlBemg3WWlrMmdQRm1NcEhVMGZjaXBlS0NzWDdWQWlKTzd5UE4wN2JyU3ZMeW5jWlB6TnpqTWo2aHI2WVY3bVRaZUlvb19aX29McE9YRDJsSWlKZVB0TXU0?oc=5",
+   "time": "2026-12-21T20:24+08:00",
+   "category": "carbon",
+   "lang": "zh",
+   "summary": "",
+   "image": null
+  },
+  {
+   "title": "AI電力荒迎「百年一遇」商機！立凱電打掉重練 美國客戶天天盯進度",
+   "source": "鏡週刊Mirror Media",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA1Q1FYWEdyeVNaV3NxV0JhcFVlUU9FSGh2ZlpNUmpyVkI5RWdUMjZDazVUckpvcERJdVRZUHBlTk5FdGp6RFJWbVhOLWN4aE0tMGVsVGtFWnE3T3VCdFVMX0JmNmk?oc=5",
+   "time": "2026-12-21T20:12+08:00",
+   "category": "aidc",
+   "lang": "zh",
+   "summary": "",
+   "image": null
+  },
+  {
+   "title": "電子業最缺！經部調查近千家企業2度上調綠電需求 2030年需497億度",
+   "source": "鉅亨網",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE40LUEyVkJvQ0lVZXI2OXhtSnVCc2QxX0ZWN0lORHJjSWQ2b3VnVFZ1N1VqSGNwMFFidFQwRkQtYkk5RC1BUWoxSDJFN1gtdmM?oc=5",
+   "time": "2026-12-21T19:50+08:00",
+   "category": "renewables",
+   "lang": "zh",
+   "summary": "",
+   "image": null
+  },
+  {
+   "title": "寒冬送暖 台電捐贈民生與照護物資",
+   "source": "Yahoo新聞",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQUXc2eHVvV1NlQ2tqNnBUSUU2U3QyVVRUUzdEUXdwSWFINGpVaWotbWlPd05UeUZYZUNRMDRBa0p0d0ZDRmU5ZVRqV3ItQkZTdWFSWXI2SDJudWlSelVxeThra21sWEowVFZSNVRRSnlHMG1ldHkyUTlvcnZBazI5eVJlQzhFcjdkWlpnd1BkU0ZQX3B6UE9abUtXZk1DQ2NtRFp5cUxFcXdOekY5dmVWRHI3WE4zSk5Qb0dHLV95QXZxZ2ZIMEZUT3gwN2xJb2VIVmFiRFNNc1o0VW8tVHZtSWpZQ3BDR1lramp0c1RrNkg2X0JGaU9VbzBhelFDeTZTYWQ5Q1JuZ1E?oc=5",
+   "time": "2026-12-21T19:35+08:00",
+   "category": "power",
+   "lang": "zh",
+   "summary": "",
+   "image": null
+  },
+  {
+   "title": "把台電測量員當匪諜公審！女網友身分被起底 陳沂一看「廣告龍頭」酸：賺紅錢風生水起",
+   "source": "Yahoo新聞",
+   "url": "https://news.google.com/rss/articles/CBMikANBVV95cUxPZFYwTG1aNmI4Y0xUY3dXX2FkaXpjdzF1X2xEaUNRaVJSNXNMV2RsNnItRHg0ZkpKMjQ3R0xzd3dqRk5TVmZCX0VYTUtUbDhnUGZ0SWNpd2ZYWFJEaEVCTmJ0YmVQbmI5YjdDMkdSR1h5WUlCRGFULWVjb2hJMXk5R1VRQnFOa1hDWTlPUGkyeHJLbXo3aDV1OW5vTDBIQnNpV0VPeV9TakFtTkdaSTBfZWsxbTBGQVd2SFJoQ2VCcm9YdC1aR1BNZ2xPQTlkNEpPQ0JyaXkwOWdEZnNUX2pHQzZ1VzBKRFFieW5ZSUZpbC1ldVZqMnA5MDhBcTFaZkZJd25mcWtqOXJ1VUYwQUZyUlMySnBqWDlWSDU5cEJCb2NGU1NNLTNCRWw2MWwxRHUzSlFCcEpGcFZNSFMzWktwTEVUUFI4OE56LXRRbUxPMnNJbm5obW55Z19EZGxQUW4zT2psSzNWckZPbkhQMGJNdl9lck53dEQwSmJ6ZWZUN3VxTDJpUTNKX25qT0RMS2JN?oc=5",
+   "time": "2026-12-21T18:37+08:00",
+   "category": "power",
+   "lang": "zh",
+   "summary": "",
+   "image": null
+  },
+  {
+   "title": "Data Center Developers Bet Texas Democrats Won’t Derail Them",
+   "source": "The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcDF1Q2loS2xicW1pdURQUzZRc29zNk5lYzUxNmUxQkVBVVRxQ0VhcmtxVm5IN0h6XzdpU0QycnZObXoxMGo2MjRaOEx0dTFFQlpqVkJqQUREMW9tbWJfbTdLd0hURGRJYkRHcnBzajNTdjR6SkR0TDlMSmVjYk41S2Q1bmhWUlpvbzVrSkR6TkRWVk5NbFg2aUpUMGhlRzNXaXc?oc=5",
+   "time": "2026-12-21T18:00+08:00",
+   "category": "intl",
+   "lang": "en",
+   "summary": "",
+   "image": null
+  },
+  {
+   "title": "奧美廣告總監獵巫台電測量員大翻車！公司粉專被灌爆 集團2點聲明急滅火 | 張庭維 | 新聞",
+   "source": "風傳媒",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE13QmREZll4QjRzaHc4WFJPRVBuamFvN2dNOERSTmRrRl8xOEZrTXRvTE90ejVWUzNMOWxsYlR5dkNiTThwQS1tQ0trZDYzUQ?oc=5",
+   "time": "2026-12-21T17:48+08:00",
+   "category": "power",
+   "lang": "zh",
+   "summary": "",
+   "image": null
+  },
+  {
+   "title": "〈立凱法說〉董座張聖時看AI與儲能未來5年訂單「非常好」 聯手日企進軍印度搶攻非紅商機",
+   "source": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1UMG0xYmdtQmhBQ3VjbWh1eUN5bWVrZ3FQWTVGdndPRDMzRkJkV01hMzh1WnBlMGZ3bUxubEpGbXMyOWx4d1NTRUZpZ3NpaHAyYVV2RGZlX3VHaUdoVExLMHJTRDY?oc=5",
+   "time": "2026-12-21T17:13+08:00",
+   "category": "aidc",
+   "lang": "zh",
+   "summary": "",
+   "image": null
+  },
+  {
+   "title": "企業排球》主場2週4戰全勝 屏東台電拉出8連勝",
+   "source": "Yahoo運動",
+   "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQR0Etd3hzMzdoUmtYYmhsN2lzMHlLVkh3U01Ca0JjMEJSUFlPdTNyZ1VJbDJhTVNVZWNxX0ZNRThYWlhEOHNsRTRvdzAyeVNxYWMteGRLT3dRNThzX1lKMnRHV2I5ZTJieERWX2ZXOXlhZ1dXNjExZ3N3VVlWN0Y0aWRSd2loU1ViZXI3SDRnQ2RnQVRCR3RaT3VKRGswLTZSN2dhdVVwYW5HdHFvSGdGTjFHMjBheXN1VzNELUg0d1BKU2JPSjQ4TjcyQU4xQkk1THo0VW40U2gzQjdVeFpRbExyVlU0WVlveGc5d0Z2bjNucFBmNlhBTWZfQWZNNmt3dFdoNGFzaThMcnF6SXRJQ09HY1NWMXhjUEFnTEpTUl9FQlg2M05yRkxkTDRGNUxMWHRnVjlDUnFHY1k?oc=5",
+   "time": "2026-12-21T16:57+08:00",
+   "category": "power",
+   "lang": "zh",
+   "summary": "",
+   "image": null
+  },
+  {
+   "title": "科林電氣(603050.SH)：2026年度累計中標國家電網相關項目金額合計約24億元",
+   "source": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBJSVRGNUJsQjJpODJwVHN1V0o1RzFUc3c2ZGI5V2UzNXlqeTlsclNuTUUtRGdGZ3JOR1h3eHV1aDA3WkJRTXJKQjZDenBGWjl2dlZ3dzVQWXJfQkFLX3NpSTc3SEtHMFNvU0E?oc=5",
+   "time": "2026-12-21T16:41+08:00",
+   "category": "power",
+   "lang": "zh",
+   "summary": "",
+   "image": null
+  },
+  {
+   "title": "《通網股》AI機房成新金礦！中華電坐擁16座資料中心搶攻算力商機- 上市櫃",
+   "source": "旺得富理財網",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxVUxCU1pkTDd6Y0owMTR4dWh1Q0JEdWRtcllLcVpFRFp4UWN6YU5yaUJqMDA3TllKMEs3aEJ4elBkY3l1TFlTRmxYeTV2WGpfM2dkd1RlbWo5Qk96OGN3R3hZTEJiZTZQelE?oc=5",
+   "time": "2026-12-21T16:35+08:00",
+   "category": "aidc",
+   "lang": "zh",
+   "summary": "",
+   "image": null
+  },
+  {
+   "title": "臺南環保局與成功大學簽署MOU 共同推動淨零綠領人才培育",
+   "source": "LIFE 生活網",
+   "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxPTWRDMzF0QmJtVnNQWmJKcENqdGRrVVYtaEtPRzctNUs5OVctbmtrRkJNTlpxb3BsSURqMzRyS0hBNllLWTEzSHNfcUJvUHVmVWNlSFZKWlhhQUFhTGd6VE1rV1l4NWRDMnBBZkpCdG5jTWRVbTVxZDNhSlBWRzdsSGZmRVk3SFVZc2M2STBOeWhmVXdmVFNmdmhSZ0hlbHhYTFkzU2l4b2VXeUZtOERpeW4wUTVIbnI5WXhYdG9ULTVGNmFzcVJ1UnVNQW0wLWxUTEoxVnRSOTNVNFZDcnV2al9uVFkyRl84cUFHakhrT0paQ055LTc4dnJyTU92cUFrN2VyMnl2bU5yNFgzQk5JTGxobFFmRUVkeTdSUHNOejhNNGFmbXNPcjVNdi0zTmFFMnByemFXTU9ieklBYmVhZC1IdU9GSVBaZVJkU3FqcmU2N3A2TmZpWDFnZlBzcVd2b3g1OUVyS01LeDJY?oc=5",
+   "time": "2026-12-21T15:57+08:00",
+   "category": "carbon",
+   "lang": "zh",
+   "summary": "",
+   "image": null
+  },
+  {
+   "title": "企業辦訓再加碼 AI、淨零課程補助最高80% 桃竹苗分署邀企業布局人才培育",
+   "source": "台灣民眾電子報",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBIM3pPUXNDX0VGZzh5ZHhSLTZhSlBCaFhnV3hzLWtjeDk5OWFZa05CY2dTVFY0XzY0aUpJQ09Tb3h3N25qdGxrdA?oc=5",
+   "time": "2026-12-21T14:35+08:00",
+   "category": "carbon",
+   "lang": "zh",
+   "summary": "",
+   "image": null
+  },
+  {
+   "title": "台電提核二廠再運轉計劃 核安會：將依國際標準嚴格審查",
+   "source": "大紀元",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1vcUp3R1djblRDaTN0LVQ2LWV1TGZWQVdWVmFZbmxudUwxcTNWd0JCQ3V4bkUtcjlKdWNWckFiMHpTa241Nmx1bkt4UmNLbDU0a2NmWVdaZUdxYjAwVUtMcV9R0gFnQVVfeXFMTXVDdWNSeDRGbVl0MnFMVTZ0Yk5hWk95bF8yaFVEZUh4LXhxNkJ2eFZpRlBmQlFaR1NxMnZPc2JpR3hwVnFLdTBDb2tHbDIwWFR2bVdYTjhvZF94U2VOaVk2Z2RlQWVDQQ?oc=5",
+   "time": "2026-12-21T14:07+08:00",
+   "category": "power",
+   "lang": "zh",
+   "summary": "",
+   "image": null
+  },
+  {
+   "title": "中國新增電力是美國11倍！AI競賽美國只剩算力「狹窄窗口期」 民眾卻還在抗議不給蓋資料中心",
+   "source": "Yahoo新聞",
+   "url": "https://news.google.com/rss/articles/CBMimARBVV95cUxPc1NzMlRVOTd2Qi1kVy1fUm9NNDhhVzUzckRoT3JIWXJ2QVlpblJ6RjU2RkNyVkM3RThxQ0VOTlBhR2I5YjM2R0IwNDc3TFRkUklBTXNwWTczbTNTNUdVa0F5M292cURHXzBzNVBNOTBqbllwRlE4b3h4MzRnb1hnUjJHX0tmMlY5RzlZbkVJdTdjazdwZ1ZCdEZ1Yks1ZENELTlneW1jQVktc2ZJVW5EZ3BXa0wta3dJR25FLXpKTERlVFlkbldvV0Z6TDRGUm9LVEI2UElDZlZVRjBtbmJUVG1WemdweEMtTU1RRHp4d0NOal9PeS1KQjExSGN0YUFJODBtSVZXN3c3Rk5Wc0VSWUkzQ3lkbVlzYkpQeWUyNFBibmxDS2RtSnMwMmRsTlNicllJVU1xVjlXTFJ4WHg5OTA0Y1lXeE1UT1B4OG9Fcktpank1QnlUNWFXTm04QjFIV1hiMXJ3LVNUb0RPdGpUdDdFNWhKdzFVc09GSTVuanpBWEdKMXY4cmF6YjBXY1FXcVEzSVJWYlVaNWNyQWJxZTBTa015MGtjcTdzNWR4d1A5T3J1dkxZdFFhSFV3WlJrbmVFdGxWR1RVMktLcVhZZjRyaHZUY3Z6SXhNYkJPV3lJRHN4YjBaeThkUXJOaElmTWs5R3FMUmNIVXJrOWEwT0ltX08zMnltQ1h4SUlCbklrSHBnb2dOUQ?oc=5",
+   "time": "2026-12-21T13:50+08:00",
+   "category": "aidc",
+   "lang": "zh",
+   "summary": "",
+   "image": null
+  },
+  {
+   "title": "串聯11國電網供6.8億人 東協推進跨國電力網絡 - 商傳媒",
+   "source": "商傳媒 - SUN MEDIA",
+   "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQUXlxNmcyOTFCM284WmZtem1GNUNtQzlpdE1KYzNxb0hsbGUtSzNMeTZEUzlxbTNFaEZzWVV6S1ZhZTAzV25iZjNWNTFOcDlaTDFpMXRvT09zSlVzSzZjSW9iREFYWFRJTHAwdmd2VElNMTVrXzZtTGtXdnBzbXZwQ0dEOVJVYzY0NEJqVzljbDhCbmcxc2VsaU1OREV4cFExbkVBbGtSaFdKTU1iRTI3dUF4WEozT0lYUzBpeS1sclQtbVRYZEZMTnVXRlJxRUVMVTN4YjhTYVBLMnI2YUZaUDlRUUtFaGd0MGxkT0dPQmNBeWItU2xRUG14WWZIeUh4SGNrdUhoTkxlQnBlN1RoUkw4S3cwVno4Sng0NE1iOURWTm5nSXU5ellWV0VOYmo2Nk9GWUYtWHRoVXhSMDBjeDN4bEw5RWRfNlEtajBGY1REUE0?oc=5",
+   "time": "2026-12-21T13:47+08:00",
+   "category": "power",
+   "lang": "zh",
+   "summary": "",
+   "image": null
+  },
+  {
+   "title": "台電送審核二再運轉計畫 核安會：依法規與國際標準嚴審",
+   "source": "公視新聞",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9rcklURFdLSVNNWm15OFhRTWlDU3ROOFRzRl9HZWwxR01NU0JPNVRmVUJpNnROaExWOEpoVzl0QTVNX3FneXotSl9wNnBERzQ?oc=5",
+   "time": "2026-12-21T12:34+08:00",
+   "category": "power",
+   "lang": "zh",
+   "summary": "",
+   "image": null
+  },
+  {
+   "title": "台電測量員街頭遭「獵巫」？最初質疑網友真實身分曝光",
+   "source": "中天新聞網",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBLWm1NMUxNUzR4YVZHZWREMlNmYkpFb0o0LVk0YVNtUkN5VlFlUnpvMXhqcnBZOTI2T2ZzME5UcFQyX0Nhd2E4V1ZWNGpFUjBwTGF3?oc=5",
+   "time": "2026-12-21T12:34+08:00",
+   "category": "power",
+   "lang": "zh",
+   "summary": "",
+   "image": null
+  },
+  {
+   "title": "從兆瓦充電到智慧電網：驅動能源轉型的關鍵測試技術—是德科技",
+   "source": "新電子",
+   "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxOSF9lbVFoZVVxUklLOE1Pb2ZmUHJaeldkS2lHYTVjWnlsT2p4UXlaN0puM1NXcmoyNlkzNThoTEJaMldoRURIWG5sT21hSHZ4ZUt2NVY0VGwydGZrdUZMWElBTTNoWlNyenUxdUJmelN5SThiWHdKOGdkbG5NNDAtdy1zZTJ0R2UzRFB4OEZlYXR0OHZSTFpzMEhPWXdzNmhIT3phTTdObHdUOFpFWmRnbDFwM2pQM3JRbnR5Q0NHZjJ3ekFfOFVSZ3pORjVFOFBaZ0d6clNhSFJSY2ozbk8xUl8tdm9hQi04T3dTbi1QbHpvV25RNmJMbHU4YWNWekp2cy1oVXZXTS1tRDhUYWQ4MHhNbHkyTDdldE1hSmVXUW9RTFdCVndNVGxMUktYdEZVVk1oN29lYV9mSkRMQVV1dklQSW1mWWNWREVzUA?oc=5",
+   "time": "2026-12-21T11:55+08:00",
+   "category": "power",
+   "lang": "zh",
+   "summary": "",
+   "image": null
+  },
+  {
+   "title": "內蒙古成中國西德州 34GW資料中心版圖全貌曝光",
+   "source": "TVBS新聞",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9nTm5wWlJON2pfMG5jWWYyVURGeVZMay0zRDlra1JtbEVpZmF5bjRNTEw2aGhQamxBcWZPSEVBNlcwMVBaem9WaEhQNENvdw?oc=5",
+   "time": "2026-12-21T11:38+08:00",
+   "category": "aidc",
+   "lang": "zh",
+   "summary": "",
+   "image": null
+  },
+  {
+   "title": "【才喊歡迎吵架！女獵巫台電員「身分全起底」急刪帳 公司被灌爆】 台電證實該名男子為工作人員！ （#01J）",
+   "source": "Facebook",
+   "url": "https://news.google.com/rss/articles/CBMiuARBVV95cUxQelBYN1FrUXF6OXVHeEtSR214N3RsNE9zS0hWajJ4UHJIV0dOMjdjbnpSVURTNmt4XzR6LXdkZTVsay1yc0JQbGgwUl9yNm5JVWs0cTB1dW5OVGhZTVE1NzJCenZGX0MwV3kxRlFoaTZrMEZ2NXdRZUNrM0U2ZGFxZkhLUHl2U20xNXJvZThYNzNjUjE4emhndHBrY1c2OFk3bENrYy11ZTd2YVRYdXhzeWRlcHQzY3Q3TWZlMUE1aVlfS004N0tLTFY2N080Q1pzZjBMYjQ4YlNoeXk1YmNaNWxnZWFfcndndFBXdzEySnQ2UnREaU5HN3ROMEhjT2prV1hsMksxS2pFcFZsV1BMRDg3Q2h5SXJJbEtUVmNtUFhVTDRUNjdUMkNlakkyUHNoSkRqdS11WDk1SG1FZHd5NkkyWG04dFJoRE1oRW5MQVFnWjMxcGlsUklKQ3lGMEp1QklxckdTQmFwcG45emFYYlpiUXlPbWlvUjh6NTFOdVROTFpjcW5XVHRydlk2Z1BkQnU3QThyQzJ4REJ5WmxpandjYU9IRkFzbmUxQlIzVkdiZEJYY0xCYVIyeG5jWVRDSTY3Zk9ZLW1Qc0VtdkNYQ08yM1o5LVlEbEZOSnFYbVV3OE5fU3JRY2EwMVFoR2RZV3hyN25NeGUteFRqMVFBVlJGSlVyMXVPSm1pQVZzdHBMaXlfTWtyenkxblQ1ZmZfb2dXQUZoS2tKMTd1Z1FFck4yMlBjSXVM?oc=5",
+   "time": "2026-12-21T11:12+08:00",
+   "category": "power",
+   "lang": "zh",
+   "summary": "",
+   "image": null
+  },
+  {
+   "title": "誤把台電測量員當匪諜公審！廣告女總監遭出征急砍帳號",
+   "source": "TVBS新聞",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1rZ2puTU5KREZRNlNuZHV0eGk3UlBDcTFjMDlqVS10T3BMRFZtUHRGOWJUelh2SC1JSnJndGVKUEwwU2JvYWx5VWpFaEZtMVU?oc=5",
+   "time": "2026-12-21T11:08+08:00",
+   "category": "power",
+   "lang": "zh",
+   "summary": "",
+   "image": null
+  },
+  {
+   "title": "焦點股》碩禾：美缺電法人喊買 目標價上看172元",
+   "source": "自由財經",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9PR2VGeFoyQzVXbnRyTzlOdm1qejAxX0FvWFVCX0hNanJnRkk4aW53dk82UGltVWRGU3VXaXFGVS03RmlMQUxJbXJnajFLMFBtOW1LYzdiT01jYl96TU1j0gFkQVVfeXFMT2tZNTdmZlNMc1JKRGRuMVVmRXZBRi1zTko5a1hJeFB2NXJqRWszNi04eFJsNU1PT1U0aVpxdzExR3FPejd5dklIYXplVk5CckRqMWJfZDNFRVJnOFNOZXdOLVFqQQ?oc=5",
+   "time": "2026-12-21T10:34+08:00",
+   "category": "aidc",
+   "lang": "zh",
+   "summary": "",
+   "image": null
+  },
+  {
+   "title": "才喊歡迎吵架！女獵巫台電員「身分全起底」急刪帳 公司被灌爆",
+   "source": "ETtoday新聞雲",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5lUjM1QmRVSXhUeW1qeVBUcnU3dDM0cUQ4a0tGbXhuOHVSX1p4OGF1SGI4ZmVPTDFJWTRLcjl2TGt6YmlZa3hrOHlIRVdMYmtZenhCal95TXRwVWRCTVHSAUtBVV95cUxPX0JXck1hS3NGamYwNzg0d0x5aUtrRUxwRVNMNVB2QTZYWnFpNk9VNGJDWVRNUHVVb19McTF4b1NQN1VFVUVrNTEyeDQ?oc=5",
+   "time": "2026-12-21T10:21+08:00",
+   "category": "power",
+   "lang": "zh",
+   "summary": "",
+   "image": null
+  },
+  {
+   "title": "泓德能源董總遭收押、森崴下市…全世界綠能股都慘跌，謝金河嘆核電不容易：台灣不缺電，但很缺綠電",
+   "source": "今周刊",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTHducGhaVVlYelhTY0JJbnVSaGFUXzNfeHJGUTEtLTFpMFk2RGJfU005SVdXbUZPTF9CZThzTFQ3MzhlNHVHNUY5bkx5dlBWempubm1tbHlaTTVtb2p3Z05CV3c5XzZPdnF6YUdkZ05rMkZadWJnM3NsRHFDMlY1TQ?oc=5",
+   "time": "2026-12-21T10:00+08:00",
+   "category": "renewables",
+   "lang": "zh",
+   "summary": "",
+   "image": null
+  },
+  {
+   "title": "氨能也能為 AI 供電？新加坡拚 2028 年啟動示範計畫",
+   "source": "TechNews 科技新報",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1xWnlabXBXcEpGekZYNzFSSmJiZjJKaURiX1BLTnFRdUF1UFVRaUhCejVseVhCbU1FRE1vNmxEMUU4NFNVN0N1RFR0QkhRUG9QMjFaTF81YmNNMHBMdWpqQnZaYUNCRF9kTjE3cGY2ekkwV0kyWWFRNg?oc=5",
+   "time": "2026-12-21T09:58+08:00",
+   "category": "power",
+   "lang": "zh",
+   "summary": "",
+   "image": null
+  },
+  {
+   "title": "南韓凍結明年一季度電價",
+   "source": "韓聯社",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSnlqeHBNWUw3TVlvd3hwYTFFZ3NPWlc2d0g5WlJjM1NhaU1mblJTRFFUa1RVU1ZfblRIa052dDBZNFI1TXg3T0hiUENxaXJvRmVrajYwcjRzd1FlWmgzaFkwck9qeHJBQm1wVXppWnlNN09KMC1MUzNKTnh2SHZhaUNHdFc2TWtXb1RyUHRHMlFaNXFITUNfeg?oc=5",
+   "time": "2026-12-21T09:58+08:00",
+   "category": "power",
+   "lang": "zh",
+   "summary": "",
+   "image": null
+  },
+  {
+   "title": "新核能蒙塵 謝金河：技術未解、股價回原點",
+   "source": "PChome Online 新聞",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMzJWZmpkSndkYUhqVi01V2ZoUHl5OE1mSy1UX0ZUMGVrVmFMUEd0SDl6Z3p0OE9wZUlIdE1CUHFlSGpUQ1N5QXdSVFVfejNVbm1tT2tRdmwzSVNpVGo5bm1lNGtNYUlPazk5UjFrVnhCWklrV0wxVzFxMzJsYlZNWktYRzVfZ2lmT2Vv?oc=5",
+   "time": "2026-12-21T09:53+08:00",
+   "category": "renewables",
+   "lang": "zh",
+   "summary": "",
+   "image": null
+  },
+  {
+   "title": "台灣航港新視野第三期發布 聚焦淨零浪潮轉型展現我航運永續實力",
+   "source": "中華新聞雲／中華日報",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBUTmVNWFhDUWlCRTV4Z0piLUoxbW9tU2liOVVSUmgtWDY1QURSX3cxMDh5NmNxQm9vOVZuZ1ZfME1rNC1RUGVFUnl1Rnp5RkRDYVE?oc=5",
+   "time": "2026-12-21T08:58+08:00",
+   "category": "carbon",
+   "lang": "zh",
+   "summary": "",
+   "image": null
+  },
   {
    "title": "台中捷運分年建置太陽光電設備 明年第1季起可售電給台電",
    "source": "自由財經",
@@ -64,7 +644,7 @@
   {
    "title": "算力耗掉8座三峽大壩發電量 中國AI資料中心掀電力基建競賽",
    "source": "DIGITIMES",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LRFV4N2lSQWs4M1duN09zd3NSZlpQTXZQTi1aekhlUDA3aGNuTWVIOEtrakhFSkVqNE9faFd2LWJnQVJSUE1rNUVwM1RTY29sMlE4UElaeHh6SGI0NFZUMG9mRkp1Q293LTNF?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZWpLeGNJaG05SDVzSnFzSFlYRG5Pa2pfODdzTUF5VE5JdnRzbHB3dXNsdFBYNGtqNHNoTGZwZHVHMzJoUkdjRXhuMHg4TW1hS3ZqRkEtSExScEVQNXlKckNmdjNWcW53UUhrbWxqTUhnN2IwNHJfU05zUmIwRXFwckc3WU5ENFVQOUtuTW5B?oc=5",
    "time": "2026-12-21T02:53+08:00",
    "category": "aidc",
    "lang": "zh",
@@ -663,7 +1243,7 @@
   },
   {
    "title": "台電人員定位測量也遭質疑涉國安 王鴻薇：小水滴獵巫荒謬可笑",
-   "source": "UDN",
+   "source": "udn",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBLS3RKQVN3MUpfOFZqUmhYWDhvdGxTUkJmUU92U2dkODFQSlRGenQxamRUMWtFbU4wY1czU05rWGZsLWRqTVA2c3haQ3Z4SjI2UFHSAVdBVV95cUxOVE1rZm5BenpZNC1CcmFjZHV3TmV2VXZ0dnJUMWlfUkJ2dVBnWF9UUC0wMlUtQzVhVWEzYnVMZUlub2ZwLWtDU0FTYW9idDExTHBiaVhhR2M?oc=5",
    "time": "2026-12-19T10:56+08:00",
    "category": "power",
@@ -882,6 +1462,16 @@
    "image": null
   },
   {
+   "title": "U.S. Data Center Tracker: Power, Facilities & Growth (2026)",
+   "source": "Electric Choice",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9acDEzM3A0SWNlUWl6NjN3UXUyZkxpRE9hZ3BtNVJkMUZ2M2dyVWkyQ0RESC1OLWZHY2oxYzlXMW1vSHdXUjNHWjZIMmNLRjhtU2d4dk53?oc=5",
+   "time": "2026-12-18T21:40+08:00",
+   "category": "intl",
+   "lang": "en",
+   "summary": "",
+   "image": null
+  },
+  {
    "title": "台電送交核二廠再運轉計畫",
    "source": "中華新聞雲／中華日報",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB2ZlZPUzlESUNZWlJVVkZ2UXlVY0NIc3BuMTFMaFc5eHNZUjBlUkZ0dldyT1ZKOThGTE1OcnNfRzNISFcwYkZ1R2x0M2tqZXE5clE?oc=5",
@@ -988,6 +1578,16 @@
    "time": "2026-12-18T18:45+08:00",
    "category": "intl",
    "lang": "en",
+   "summary": "",
+   "image": null
+  },
+  {
+   "title": "AI時代用電飆升微電網成關鍵 「整合太陽能+儲能」穩供電",
+   "source": "TVBS新聞",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9aNXpxQzI0cmFJZk9pX0xVMlNTQUlzazNHbHY1SENXNXhVY2VhMTVqS0pDUG5MVVZtYXl3d21WVlc0YXFLMGM2R2JRVzJjUQ?oc=5",
+   "time": "2026-12-18T18:21+08:00",
+   "category": "aidc",
+   "lang": "zh",
    "summary": "",
    "image": null
   },
@@ -1186,7 +1786,7 @@
    "source": "Meet創業小聚",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1CYTN0YlRyUHJROVRJZ0NrWm40OTVuRXVmOWNHeWxjN0YyLUpQUzU1Qm01RnhrVUZoeG5tMWEyS1NxTUttcUxSdmxIUWNtY0JkWTNKbXc3VHo?oc=5",
    "time": "2026-12-18T16:19+08:00",
-   "category": "aidc",
+   "category": "renewables",
    "lang": "zh",
    "summary": "",
    "image": null
@@ -1307,6 +1907,16 @@
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5hb1c0VzVLOUJaZkJWV3BJaTVqa2xaU19JbzRyV2NaNVFFbmRDdmhXRGswME13cURsY1E1QmtfenVFZ0tVT1dxbTJzQkhwY2FRQXdQdldn?oc=5",
    "time": "2026-12-18T08:42+08:00",
    "category": "aidc",
+   "lang": "zh",
+   "summary": "",
+   "image": null
+  },
+  {
+   "title": "儲能供過於求近5成電力賣不掉 業者向經濟部爭取「綠電」轉售",
+   "source": "新新聞",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1kTlloUEJTNHFoT3BMLTl5bVdfTm5uZHUxU1RISzlyUE5UN3NTZkt5LVZHM0I2UWdKM2lveDUzSFU0dTBfVFQ5ZFNMWmRqZw?oc=5",
+   "time": "2026-12-18T08:40+08:00",
+   "category": "renewables",
    "lang": "zh",
    "summary": "",
    "image": null
@@ -1788,616 +2398,6 @@
    "time": "2026-12-17T15:33+08:00",
    "category": "aidc",
    "lang": "zh",
-   "summary": "",
-   "image": null
-  },
-  {
-   "title": "反對取消RWE離岸風電開發！美國8州槓上川普政府，11億美元退場協議為何引起爭議？",
-   "source": "今周刊",
-   "url": "https://news.google.com/rss/articles/CBMilARBVV95cUxPQTJ5ZEdLbkJidTBOVG9QM3FrT3p2Tjg5VkI3RE1nY1J0WUc4UC1oRGYyckRtaTBjT0JoZWlNYlBSd3lqSU9iYk04YkJNVGtNWVVYOXVfY2pITVB6a0QzZk1MTDhtZGY3RFBaS3l6ZTFqNTRVTGM0bXV3M3NLN1VVUXlsN2JkUGNCVVpnRGROMVZ0ZU1RbENQNjhrcC1HRWtKbDNKSnp2WkZSeDBPcVhiOTdBQWlPLTVPOUtHa01YZ3QtVVhZWHFQcFNYZWJwUG56SlZjVUdLdzBMQUNmejBDZ2RDY3RBYXFaVnkxZEVoSXVYRC1mNldUNWpRZTRKRUF4NE1SWGJnV3lVOUlTdkFrdzg3U1lhVWgxVmF0RHFuNFF3bDNWU2prclZPV3R2ZHo1bDNVUHV0OEIxazdORkowRjJYa3pZSXpLT2M5RGxkUDFpMmd1WnlsRER1NHVPUFRpQ3Zob2lXVkhSQVhCTDlzaDZUMktfQlJ0aGtRSVVXSHBkTVhycHplcllDLVlWc2QwVGtQYlc4U1pVRzNobkt6QUhYM2c3dHdGSGlMSnA1UUdMMEsxRkY1TTR6dmIxZW1YWEtHLS14TkZOOTA3WUVRUEZFRmtfUm55MllqRlJrX3JpakF5VW4tWnU1T2VOSy1ZVlY2SkttdVFUakhOS19PcFlybXFtTnZZMkljSHliRC1zZUdy?oc=5",
-   "time": "2026-12-17T15:19+08:00",
-   "category": "renewables",
-   "lang": "zh",
-   "summary": "",
-   "image": null
-  },
-  {
-   "title": "美民主黨擬課 AI 用電稅，每度最高課稅 0.2 美元",
-   "source": "TechNews 科技新報",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBuc2R4dWZDbjVyRUlsYm51MXZBcXljNWhzams2SXp1N1JnZWJqSVpUUjBiRWtVQ0huQV9WZVBvd3lBczVtNnZFZk1hTGJoTFFIVzVEeGk2VFZlaFJZdjYtazVRU0hJSzdHX0swN0tFQWtoY3VNaTVB?oc=5",
-   "time": "2026-12-17T15:07+08:00",
-   "category": "aidc",
-   "lang": "zh",
-   "summary": "",
-   "image": null
-  },
-  {
-   "title": "宏泰人壽布局綠電及再生能源投資 獲金管會肯定",
-   "source": "Yahoo新聞",
-   "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNMEVPN3ZqX21LeEppQlMtel8zN004VWpXTGdDSkVYdnVES05KRWdvSVllQnI0ZDFFWThpYU0tR0pDNVFwLXBic1lma1JvdnRpbEIzTEZPd1BMd1dVRXJIY3VsZndzdHhFY1F4cnpfV3lWRTdpbzdvdmRlNUkza25YZ0c1RFhscW1KaTAxb3FndERmcVlhZkgyMmpxWjZpVkgtRDJXOUw3T3BQU1JoVXNndzdyaTRSZ08xdVpaOTBuR3dFYzQ0Q05wLTNnWEZzVDRhODI4T21qNW1ubklWV0toZmF4b1FkcWpqaHJhYUxWN2lLNklDcElacklFeGNBM3ZrcE9uT0xmazd2UllvOU9fVTRtNFBsdEhyUlJ4ekpvaDhmYXYwWjVacWZFY3VJbURIdFVyS0dpZU9NZWUyRUktdkNDT0REMUo3Qll2bXBLZnE?oc=5",
-   "time": "2026-12-17T14:32+08:00",
-   "category": "renewables",
-   "lang": "zh",
-   "summary": "",
-   "image": null
-  },
-  {
-   "title": "AI淨零／台東首座沼氣發電設備動土不僅廚餘去化還能發電| 產經",
-   "source": "中央社 CNA",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9qaTF2b0dhRjRMcmJDZGZXQXl2TGRVZFZFREpxc1Mzalc2UXh5NVJCdFB1Q0t0QmR5TW5MLXZwRGZnUlZpSm5pajBmajFHSndqRGpLYjRjVG9tNTRUZEE?oc=5",
-   "time": "2026-12-17T13:11+08:00",
-   "category": "carbon",
-   "lang": "zh",
-   "summary": "",
-   "image": null
-  },
-  {
-   "title": "AI擴張撞上電力瓶頸！德州資料中心用電需求逼近歷史峰值2倍 新州長揚言暫停審批",
-   "source": "Yahoo新聞",
-   "url": "https://news.google.com/rss/articles/CBMi8gNBVV95cUxNdnN1Szl2cXpOYW4yd2ZvRkJnQVdMZEM3WE9jMHNNTXkwWDlRR1MzLVBZQVR5N2Z0QTVIYWV3V0FWeFdmd0NkX3EtZDNSS2xLdmpBYmVKQlFzMGJFZGxRWDVyaURjQ1dQZURUSE5QbUxfYzlwc0c3cFRFR1JZV3VLVFZ4RlNMa3lwajFwRVdrTFA1Z0FYR3ZxVGpaRW1BM3A3REsxTGdGSjNPRXFIVHliM0tjWlNzdWlMc3QzRmprVnBSbnFHOEJMS0pMWWRxNjRZZ2lYNnJHcktweWxkT29DWDM5OFpaUG54UEQxSmV4OHQ4M2FOcU5OWjNMd0I2YUJ6dl9wVkhMTDQxdDB5THFndUQxU2d5dXlhX3FHZUd2N25FaXRLN3M2eHJpS2M0aEVSYll6YXgzdXc4VDlLaEdxakd3YTNPYlRjOW5fM3g2LVNPckVma1ZaLWhRQU5kU2FLUGNGZk1OdWtEUno2SlVGWlRpWFFhdjU1a2lIN2NZX3BxbFB1S2h5WTJ2czNHUElnbjJ0RFpWdXpKcmViRTdwRTRFZWJOc0ZLSmRsdi01QXhISFFibnhnVk1McjhkVXRic1NZUGg4LVN2NjhXMWo2Z3gzNS1QM3ViSjQ1TTRTWTB1cERMLXhZa21TS2ttYkd5cUE?oc=5",
-   "time": "2026-12-17T12:51+08:00",
-   "category": "aidc",
-   "lang": "zh",
-   "summary": "",
-   "image": null
-  },
-  {
-   "title": "北富銀攜手台灣氣候聯盟辦永續講座 企業從淨零減碳走向氣候調適",
-   "source": "Yahoo新聞",
-   "url": "https://news.google.com/rss/articles/CBMisANBVV95cUxNbFEyandvRUdDUzN4LVpReng2dDUzcDRtZ2VPblFnN19xWVJJbFp0VWVnRU1FQU5VZDF6VkFRU2NYVFE1OUpEUm9QaEozUnoxOXJSbGdtV1dmS3h1TUltYXBoVWZROE9GS1NkVGd0SFhROUhJVnN4TWZTY0ZkZTVSNlp0R0pfSUZDNFhvbUEwUE1iUmc1c3pjRnJydTF5MWlyc1V2eUZ0enlWRG03Wi0yY1dpZXVZWi13eVEyN04zQUNabk1TdE9SMTlMREZhSVgxY2pWSUFzSTZSN2ZKZVdiaF9qejBReTNIVUtGREZ1b28wZFpNSWhRbS1KVTJWanBFZFJyY3J1UnZJOG5qSzl2WUtIZllkQmxuV1dTYWVJZ1BJWFF3UjR1RzA1d0pnTjFHNnphb0tqcE5Ca2JEU1BTN2RfZFRvMDR6R1hjNWFCd3ZqRU5paVpKNUNPZTZ5bnlDLUxuOUUta1ZwdjFIQ2JJaW1BV1JVUm1iRTBKc21fQ2p6a2xnbWcySkRwUU1fN1VBSGVmRklHQkRUbkNrTWRmUlFoS2RrXzY1ZmlHeEZST2E?oc=5",
-   "time": "2026-12-17T12:38+08:00",
-   "category": "carbon",
-   "lang": "zh",
-   "summary": "",
-   "image": null
-  },
-  {
-   "title": "廖明輝專欄》從台大原子核加速器省思台灣淨零之路",
-   "source": "中時新聞網",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1DMFZiVlo5YjFFZzFHT0ViRXZGT0sxU1VHcjh3UzBQVkE0dEVRN3FtcVQwM1RLSEQyNTlvOVRzVWI0X1FfSHhsemozV2t4bVVHakRyd2t4LTFfeXNSMDhoVmFUQi1SNDQ?oc=5",
-   "time": "2026-12-17T11:51+08:00",
-   "category": "carbon",
-   "lang": "zh",
-   "summary": "",
-   "image": null
-  },
-  {
-   "title": "115年下半年電價不調整 經部支持民生電價凍漲至117年1月",
-   "source": "客新聞 HakkaNews",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5ZNnlTWEdOUHNmbFp0VGRqZEFMZzBGbWQyQ1BjRVhJLWhrWWVnQmR5dTdGd0VDak05cTl2eC02SXF4RkxqTXhUR2lIYU92Yld2?oc=5",
-   "time": "2026-12-17T11:05+08:00",
-   "category": "power",
-   "lang": "zh",
-   "summary": "",
-   "image": null
-  },
-  {
-   "title": "The Price You Pay – Anthropic’s IPO Spells Out the Data Center Market’s Exposure to Natural Gas, Power Prices",
-   "source": "RBN Energy",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQjU1aFRRUDJJd3pHeDY5WjdOcnZucHE2eGQ1NkNxSnR1R3pwQjhBZjdXMHZtS09LYXhzMV9STkxBUDV3VTJnMDdtZVhDQkszeUd2empqT3c1MjhjYUlDb25LbTZsTUxpeWE4RDMycFRCLUpfTWtUVGZDRGpCenJ3bzREWlVud1BuX1cyeXE4anhTYnBaVEZVemdNQ1B2d0pqWlhabGN6SW40ZDFBN2VwNUxVSnRmcjljQ1E?oc=5",
-   "time": "2026-12-17T10:01+08:00",
-   "category": "intl",
-   "lang": "en",
-   "summary": "",
-   "image": null
-  },
-  {
-   "title": "亞福儲能偕Gold Standard推碳權新規「G-RESET」助企業「儲能變碳權」",
-   "source": "PChome Online 新聞",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcXk2SXBGby16QXJ6TlBqTmY5MUh5bDFHS0Y2bU1zNVkwMGlmNUY4ckQ0Q2g2ckFsTVgwTEJQTklDUEhYR1NJRF95OEh2ZnJOZHZsNWNESlBQM281SnFoTVE5R3JncVBVbWl6MHEtMXNiM3BQZDR0bmk1eDN6T2t4M0lfeUVFQmEyV1c0?oc=5",
-   "time": "2026-12-17T10:00+08:00",
-   "category": "carbon",
-   "lang": "zh",
-   "summary": "",
-   "image": null
-  },
-  {
-   "title": "【電價凍漲至明年3月底！95無鉛33.9元封頂 2類用電大戶仍有變】 民生、產業電價全面凍漲至明年3月底！ （#01J）",
-   "source": "Facebook",
-   "url": "https://news.google.com/rss/articles/CBMitgRBVV95cUxPU2tpM1FoSUEyVlgzM3QzblRnZ1R5SG4tTm1ORFlCNFlsRVBPMHVYTzBhbG04dTVpT0dibHZQZUhDUllTUnJ6WlFfUGRtNDdxX1FVR052cFUwbmFOblp2SmlCcDFGWElyTlpTMW5XM0ZhQWJvS29veWZnOFowUUFyRXY2T0xDZTd6WGZ1bkZCMjBYa2ZPTUJ5WGpEcGdMc3BlQ09GNWVWQVpGY3VyalZpcWdCSWN0UUFCYzhDOGI4X01fN0l3bXFkTkNNWTdRMnhWZXVlbDJYQS1HQXRaNEdnNDRJdDgtZ0EyaG9EWTdpRmFaakcxY1hsd2dSekNWYkdJZUs1R1lTVHMxRUJsaEZlWFJEUjFFdWJHR3Q2NkZYTU9kOU1CbGxCamRndkNiSTBudEt2S2Z4LVV2SmZhTkRCN2xZelpSdTRpTzJlTFNTVmdUakdtbi1UWjVJZGdqdV95bnN0UWJ2UlFhSkRCLTRJR3N2TzJ6eTMtYnE0aUpWYktlZ1EyM25BVmhuajlvcGRpeGhRcERseEQxeF8ybVJDQlBHbnVUVEJ2TVk3SjNNS1kyZmlJS3ZPQ0oxRFloaWlaZXpfRzJwUG45RjcybW5TSVlXclhsRlVhajVFREQ1aGtHNjFOWnkzNFpyRHMzbUtBN0g5OHh2QU1EYkNFdzRZeTZzaHRFYmYzbEs1dDNwNWZ6MzZBV2g2OWxWZ0tOS0xRaDRIZm1na1FTOGhBaFpXNEoySDVuQQ?oc=5",
-   "time": "2026-12-17T09:52+08:00",
-   "category": "power",
-   "lang": "zh",
-   "summary": "",
-   "image": null
-  },
-  {
-   "title": "電價凍漲至明年3月底！95無鉛33.9元封頂 2類用電大戶仍有變",
-   "source": "ETtoday財經雲",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5YLVU5R3IxaXVPMWZQQWlGcGg3eTRYTDZpSGJFTEdJS094SE1sQnFIMnFhWXE4Mkw4TXJEQkI1aTdEd0ZUeUdPY3dNekhiRXJUWWfSAVBBVV95cUxNYjVfRmt0c1YwRjlDdEF4cEdzeGE2OTNPa1loSHFON2pwb3l6U1FYRUVrOU9ZZEU0RWJGUGxwU0dyRWFlbEhFZ3JJOFAxUUR0YQ?oc=5",
-   "time": "2026-12-17T09:18+08:00",
-   "category": "power",
-   "lang": "zh",
-   "summary": "",
-   "image": null
-  },
-  {
-   "title": "電力是國力也是城市競爭力 電力建設須全民支持",
-   "source": "自由時報",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5ZcG9KZ25EMmlWVXY2WXoyZVdya2stSGUxUzBIbDAyOXgzcERZOG11cFNMQUp2TEU0V05IZ2FheU94anoySk1BclNmdXhFWXBz?oc=5",
-   "time": "2026-12-17T09:00+08:00",
-   "category": "power",
-   "lang": "zh",
-   "summary": "",
-   "image": null
-  },
-  {
-   "title": "阿波羅電力獲玉山銀行62.21億元專案授信 加速1GWh儲能布局與AI算力供電商機",
-   "source": "行銷人",
-   "url": "https://news.google.com/rss/articles/CBMihwNBVV95cUxNd3pDSnpsS1M1SXdRTmdUOWVvbC1yb2NHUVZpc2JIVXdZMFd3MGNLT2NMdXZrR2g4ZkRqZExJRW1CNS1lZ01lb3RQRDE3cnAwMG1LQWpwZlluZHJfWUpBN1FqZzJNR1o2eVk1NVc0bGQtbTk0OFI0eFMtc00zd1MyaUh3WXFSdUMyRERwall0dTdDcXNOc3VPRk5rT2daSjFXYVZTSHVjWDlPT1EyQ2szQzBsc1dWZjhQSlBWSVNJMmdHM2MwSWRjLWlUMnJ5UDBhdUw2V2VQUlpkNGI5UHd0NFUtcUc5RmVXRHdFYjNyS01JX2JWQ01rRTJQU0lqM0s0N1dMSmo1Uk1Oc2hucmRIZS1WSVYzWVpsTll3ZEhkcFRIUkhSUjdnNmNlTkR6Zmx4V21BSWRWUk1oMFh4TVg0X3F0VmlLRzd2WmtVLWhCcG5zLWRxbHZJdThkTFcxcWpURGc0elBjWENod0MyX2VLenEtNDQxeXB4ODBOeHNDR1dXaS1FLUlz?oc=5",
-   "time": "2026-12-17T08:52+08:00",
-   "category": "aidc",
-   "lang": "zh",
-   "summary": "",
-   "image": null
-  },
-  {
-   "title": "Meta’s data center in Richland Parish brings $4B in customer benefits, set to save Entergy Louisiana customers an average of $100 annually on their bills",
-   "source": "Entergy",
-   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQaTBLQjlzZW4zb3RWZTJmTjM5ZWNWMXVWRnA1cG5PalhHSWJKZHZ0TlFzOEtzRHBldU05WmMyMkZ5RHJiNXlBS0lwX0lja0t2QnFOZ3ViVFhaMjh1WnhYTl9oYUQxU0V0d2d0amFkUEJUYkdPSnYtTF9sZnNoZVpnNlFnX1daalZxZUVJVklndHZ6SGlRd2FDc3M2ZzdVMDE4RHowclNrbHkzY3dfTExIcmE2UlVURXh5d0o3MVJ0eGJqRGxWcnZ6anNYQUJPOTcxY3dhRlM4eG1Namw3ZFRReWRvY0ZQQmVZQzlpYkJvdFl0cXVzWW9LRWhTeXVpUVNpVlUyMFltNWQyUQ?oc=5",
-   "time": "2026-12-17T08:40+08:00",
-   "category": "intl",
-   "lang": "en",
-   "summary": "",
-   "image": null
-  },
-  {
-   "title": "OpenAI遊說華府設專責監管機構 盼派員進駐矽谷實驗室 - 商傳媒",
-   "source": "商傳媒 - SUN MEDIA",
-   "url": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxQWjJPV0JZNi1MZG1FV2RwMjluUDdETlFBMUVvdmY3UHJoR0VsWE1kbVpWZC1rbGppODVxTmg2cFRDdDVyamNkc1RnZDFOOFh4bXllcUZaU3hwWU5FM0cwT0V4aC1oRk5DOThJbEJrUjc3WXg0RUM2eVlvLS16OEhDNENseDV2aDVDZTFveGhUekdjX3pGRE9fX21xOVFtTXZ2d3l3U2QxcHNwOEs2X1llOVgwd1BYUnAzVzdiaTRLMjFUYTFnb0xFSUYxVHdYUnJsUTZRYUNBbnZFUUJXaVBHMl8xLU1yZnl1VElBdFlwY1FrTDZFeWZ5RTBTa1o0Yzd3VjQtTEhWbG5TemRFcUF5VG9HeU9kUXFpVXBjTEJtS1FMYUhITmxpY0ZodFl3UHZta1EwSEQtSGdnX0paN1NZQ3FQVWc0bGJJcDF2di13MHllMFllcjEzWkZXNllZYmYzcFc5V0tYckMxM2lVU0h0cTlTam1YUDZN?oc=5",
-   "time": "2026-12-17T08:27+08:00",
-   "category": "aidc",
-   "lang": "zh",
-   "summary": "",
-   "image": null
-  },
-  {
-   "title": "台電電價凍漲至明年3月底 平均每度維持3.78元 - 商傳媒",
-   "source": "商傳媒 - SUN MEDIA",
-   "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxPc21PLXBQWkJJVjd1am1LOHRsTEhQbmQyRU5QTWZEMFRCYTZTY2RmMnlIOGtWOUh2dlM1QkZWOVFBR0VYSU1XMmtjRW5LZ19Xd3lranlJMC1rbWtiQVY0QW94OUN4V3FzUUVoblcwem10RmV1YWdMemtUaF92VV9XNUtPOTBBNDZlRWh4UDBVWVFOR3hhTXZlSThXR3lXWDQ4a1pfZ0x5dE44cFpwU1NQWjFKMHB1TDB0MTRxYjJaTmQ5em9WaF9VX1FaSzk2QUh4dHk1SHVLZUt4NlBpNklIUk9ZbmZLdWxVMUt2V0R3YkRrTnVxU1FjX2dRbG1YY3hObGpJVkdRSmZHUkZGU1FuVVhTUUF6RUI0RlVydC1Oa012a29oMlVlZUVDNUwtNDNjY3JhcC1rbjh2WlBydEZpd09STlpRTkRJekUwbmx0X2R2OWc?oc=5",
-   "time": "2026-12-17T08:23+08:00",
-   "category": "power",
-   "lang": "zh",
-   "summary": "",
-   "image": null
-  },
-  {
-   "title": "因應AI資料中心用電荒 美國擬建130座燃氣電廠增191GW電力 - 商傳媒",
-   "source": "商傳媒 - SUN MEDIA",
-   "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxOd25EM0Rnd2NyYWxLWDhtbm84RVdRUTRLNkFBWXdoeHhZR2lpRExqMUNXYXhCLVF5SF9lem04X0FNNHpfdm1YeDlPMzJwU2lDeVNvSmZkMHE1TmRRV2dUQWVZZjYtbHBlcmlkN3pPRkl5cUVBcTBNaXdnc2Y4QjdRTTU3NE1SREJYdVREWkxzWGxjNFJoZGk3REx1VzRQNVlZV2ttWEI2bkxNZ0dkY3VSQXBpRWU5M0trZXpabWw1N0N2VlFsWW41T0VlVkVyYzBUM3dXWThBZlBiR3R5dTB5UjZfUHljVmhxSVMyUkhyQjRsQ1gxaFVheTRFWnFBNE5FWUlvaHU2UkpZWnl3Tm9zdHpGLWJUUmtKcGFidkFMN29ZZHhFdVB5d0stXzZmZ0tXMFdPU3pYSnhfZkpQdy1SZ09DWGd0Y3gyZ003S3dLeGliOXR2NVBLUk5CQjJZZWdnd2EtYjIxQkdWTHVoUzk3VmstdDA2ZFNuWTE0eDNB?oc=5",
-   "time": "2026-12-17T08:18+08:00",
-   "category": "aidc",
-   "lang": "zh",
-   "summary": "",
-   "image": null
-  },
-  {
-   "title": "Regulators advance Entergy’s expanded power plans for Meta data center",
-   "source": "Louisiana Illuminator",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBfYUdPM3RDSDd2dWN6UnJSSkJ5X21CazhiQ2lVbTl2LVB5cU54b2pBSVBaZTczazJYajhqb1NMMEZZRlRGMWpOX1hrd1U4X2d1OEJ3UVNjaThTd0d2MllmZDBB?oc=5",
-   "time": "2026-12-17T08:16+08:00",
-   "category": "intl",
-   "lang": "en",
-   "summary": "",
-   "image": null
-  },
-  {
-   "title": "阿波羅電力獲玉山銀行62.21億元專案授信 加速1GWh儲能布局與AI算力供電商機 - 商傳媒",
-   "source": "商傳媒 - SUN MEDIA",
-   "url": "https://news.google.com/rss/articles/CBMi1wNBVV95cUxPaUZVbkhWa2xNNVJuQjVydENKNVpzQXktbUlIdEtRcWxidlNVdnUyT09lRFNaX3I3aHZYQmxtbWJTNWtxR1VGR0poTHZYZHQ5ZExzeUs3Q3FUY3dwWVd4ZWxzLWt1RFFrV01HUm5iQU4zaWtzODFldG8wYm1lOER3X0lzZXRBSE42N3JISFRZT2pfUkQ5YlhreHdhTHJWQWhsN1ctcG5LT2FWa1FSa1R5MXJqckZCZnhrUVd4OE9xX1VqcmwzZGZlYU94a2FKVURlN1E5QW9hbWdpN0RncU9rUmcwSGV3X2lqWm5UVkVBUS1uc2F5VWpyMldTQWN1VGMyWEEyanFOcHBReFJsVWpuZFpuWk9TcmI3TzVkaEVtMjMwOUxVR05Tbm04UU9zOTNPQjlXOTVrQkl2eElxQ011V0JIY2Y2OUJxamVDQnFjZWlOWnNyYk0zRkZCVFRkcnRJN19KbHE0V1k5STZpQkhNdXFzSHB4MVJBakxPbGhyQnU1cl81NVh0bFJYbHdDblZUNEFRYl82Y3pJUUFxUGZweTZwZElSMEJKVVdDcUNQUUtJOTF1eU9hZHF0WGV1MnVlU1M0YktmaHpiRUNfbEpwbW52V2U5V0k?oc=5",
-   "time": "2026-12-17T08:15+08:00",
-   "category": "aidc",
-   "lang": "zh",
-   "summary": "",
-   "image": null
-  },
-  {
-   "title": "Spanberger joins bipartisan coalition seeking federal intervention over rising electricity costs",
-   "source": "Virginia Scope",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNT09fUUVQY3MyU1JoajJIdWhYUXBJcGppTk1Oa19pZ0wzUjNjYTJlSDh5cGFQT3hGYzZtTHdPX0hNeWVGUjJORE1FU3ktYU9CMWQwM3pGazU3eVFZNW9fMlVXLU01cm43MjRxc0lqRFFqZFZyakd4aWRJYmc0Q3RTemF2b1NyY0xwMlZPZ3p6SXRSSDdieHcyRDAwQ0JzeE13R2gtWTFOOFJhclpVNFg5SnRyYjlMb1hfd2hXazlPa1EtVEtYY1E?oc=5",
-   "time": "2026-12-17T07:25+08:00",
-   "category": "intl",
-   "lang": "en",
-   "summary": "",
-   "image": null
-  },
-  {
-   "title": "Pennsylvania leads lawsuit asking federal energy regulators to overhaul PJM",
-   "source": "Pennsylvania Capital-Star",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdllITFVWNmNWcnN1ZWU2QnEyaTREQXdIQVlZYmdDeHEzbnFrbXUxeVFJQ3NaOVBhOHZYazR0ZjhEZHRXZnJUQ042TWcwRldMTVNHWlFwQkI0Wkx0NmNUZG5YM2dvVkMtMVd2WWF0TWxjSV84WjlOVEx3ZEdsNTBRU2FYU3VpQlFxQktGVmU2TmRLTUxubjdtZ183NVJ2dUQwRHh0NV9oS0NWdVZEQXhrMEZQM1c1eVdaLTNoOVNWTTVRQQ?oc=5",
-   "time": "2026-12-17T06:57+08:00",
-   "category": "intl",
-   "lang": "en",
-   "summary": "",
-   "image": null
-  },
-  {
-   "title": "Data centers will need to pay more for power under newly approved Xcel plan",
-   "source": "Colorado Public Radio",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE54YURSRXE0QVVOODVXd085cmgweUVvV1hpUm1oV00wQ1FCR2FMcVhRSDJiZmRuTWh1WnZITWJ6dEdJa3lyZktRa3hyd3BBY0NLR1J4NTZCVW1HZng2TE1nTi10cVEyMVNCRF93Vl9ZbnpISDNQLWVHM3Zn?oc=5",
-   "time": "2026-12-17T06:31+08:00",
-   "category": "intl",
-   "lang": "en",
-   "summary": "",
-   "image": null
-  },
-  {
-   "title": "Chevron Wins Texas Regulator Permit Approval for Data Center Power Plant",
-   "source": "EnergyNow.com",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRGpFczFJRm1mWTM2NWJaUmxlR0Vzc3NIeGxMZGNvWmZyelV2VE1iVHppOTlwRXVTMkJaYTY3UG9MRTlZenNPMkhheHI0ZkY4NWxhal9aUjNpaGl1NXVDTTBBZkZrQnFBcjZ3bkxaVDBWNl9HcnU5NzVaMjE4RTNIV0Ezekx5b1VKckNpSE00ZGNTTVU4dnZmQ29pNGVFUXN1TmQwWGd3?oc=5",
-   "time": "2026-12-17T06:26+08:00",
-   "category": "intl",
-   "lang": "en",
-   "summary": "",
-   "image": null
-  },
-  {
-   "title": "Chevron’s massive Microsoft data center power plant clears environmental hurdle",
-   "source": "Houston Chronicle",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONDY1aks5cm9YTDFCZDJNV2g5MUpTSkEwMFNxanFkMUg5eWd6ZEE5MUhOWEtMNTRvcTFEWHEwQUlXVGd3enRkZm5DMUlSelAycDk3SWZHam0wNE9TRHJGcTZnSnZySDFWN29DaHNPSGFPMWNYRVpUZHVSLUpHMURzejJSOFNuVjNRaGdrOTRxM240Q0JJUUpKc2NNalh0WmZGbDJyeG9xQzhYSWdmQ0ZiMFZGMFplWFk?oc=5",
-   "time": "2026-12-17T06:18+08:00",
-   "category": "intl",
-   "lang": "en",
-   "summary": "",
-   "image": null
-  },
-  {
-   "title": "Data Centers Power Outages (copy)",
-   "source": "Loudoun Times-Mirror",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRVVZZlhNSWJQVU9MUUJtZERXb2hvd2otWGNYY0lOTnpieXFoUm9BeFBXaFBsYWthbnJRcEVyWHhDdFZmQVJNV2dBMGJPWExvczh4ejA0ZzZLNE1hM3ByOGpxckNxUTl6X1pVWlBzNXZxenp0UWpRRk56aVhMOWxNbU1ndmJ5OTJqMy1iLWo5NWZEUlhlckJoWFFndzN3X01UTl9tcEp3cWNFbVlnT3VuRTVkdWtQTWpJSHY1dEZyVFZrS3NqNUMxcXp3X3ZwaDQ?oc=5",
-   "time": "2026-12-17T05:57+08:00",
-   "category": "intl",
-   "lang": "en",
-   "summary": "",
-   "image": null
-  },
-  {
-   "title": "Data centers can drive up Texans’ electric bills. New state regulations could shield consumers",
-   "source": "Houston Public Media",
-   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNZ0JCUm9uZ2dhUHR6dkg2LTFtODZSU214ejFWOF9NcjFjTTIwQk1rMHhsX000Y1pMUVQxU0RmazdacFNTSmJwOXYxNXpBQ01sZnRtczFoN1QxVXM2aExIek84dDZIVDlmMUgwblRSNHpuSTJOOFZhcEg0blRVZWtkd1JqVlN0eU1rNnpfTmpobUc0enVHTmhRX2ZYcGNfYVp2Y0trNFFyNjBXbHdBMnMyeDE5LXFHb0JpM2t1bjRpQWhrX0FEd1JUcDE0M3I2dnNieWZrYk5TUGRuaFpZNVQtXzNfVWN3Q1l4bXM3X2R4N2tRS3NsOW1fM1E0cFpUdnp0TmYzWGU5bnN1SzjSAZMCQVVfeXFMTzktVHI4UTQweHl4cGswTWlDN2JKZURjOU1lbnlUbkxkcUY4RkFoSXJwUktvNjU3NHpIYmVGcjN3enhLRUhQdFlad0QxVndodnNJUklaVjBIVjRnS3VCbGJQc1VLejBUbVFHUHAxYzlDSDBWMnFSbUJ4ak1IOTNDck1DS05zcmxUZHVEVVNQaV8tZE95UDJOajBzSVg1eTU3WmFJdFJLakR4dlpHQTljcFpZYUFvbEI1MDNNd3N6NGV1SU9Hcmh3d3JsZEx5LVNmenpDWDRZSHhwWE04dGdack9OZDkxZDFRQmp0aUdETEVTTTBKOWc1TjhCMS1nMVU5Z1UzLUk0b3FnLXlCVTBIWGItUWs?oc=5",
-   "time": "2026-12-17T05:56+08:00",
-   "category": "intl",
-   "lang": "en",
-   "summary": "",
-   "image": null
-  },
-  {
-   "title": "經濟部審議會拍板 民生、產業電價雙凍",
-   "source": "自由財經",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjWWhXMGxpcjJrUVZWN1VxcFByVmlCTU9iLWNWdG1JQVpKTlkySzNucHUwY3ZkS1NKRHpScXQ0cE9BWDlUQkF4YmltSXdGcTF2VkFnMlJB0gFbQVVfeXFMTlU2cEhNTXFNemM1TTNObFg1eGljSmNsbzlrbk5DeVJIRE9RbzFiWWhXQ3YxWHpISmIyVUc0bUxYRlVJX2N6cWNsdWRfek1BMmJDcW9ZM2ViVmFlVQ?oc=5",
-   "time": "2026-12-17T05:30+08:00",
-   "category": "power",
-   "lang": "zh",
-   "summary": "",
-   "image": null
-  },
-  {
-   "title": "民主黨重掌美參眾兩院 資料中心電力與關鍵礦產成能源焦點",
-   "source": "品傳媒",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1XVDJoNXpwX3F6MFJPTG5zX1NWWjVZWXFDSXNscTVjaEdBNHRiX0VFd1psNzZUV0gxSk9EbVJJTFV6RWpYNzg1YlFwZVp2ckE?oc=5",
-   "time": "2026-12-17T05:23+08:00",
-   "category": "aidc",
-   "lang": "zh",
-   "summary": "",
-   "image": null
-  },
-  {
-   "title": "Largest US grid operator's use of emergency actions to keep lights on reached records in 2026",
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNS1lTUV92U3pYSk9tWHZDenlyemtsQVpReVFwOXVFU2FPaVV5aHYtbi03MHhIUHRLei01UzB6XzU5TVRoMGpNUE1yQnNGeU9Vb29jR0w5Q1hobnp1YnNMbkhhamFHLVFfUDZ3SGZvZWxEQmlFcVZvVkZpeUFlb211dXBLVThjWWJUZnJ0c1pGVXdTcHpqdWNYQ2plZVI1eTIwWF9JWVI2WVJpcFJUSDc3d21fSlo1c3hnbTNUSGhpQ1RNTHNVU1NzREpaXzY2QQ?oc=5",
-   "time": "2026-12-17T04:55+08:00",
-   "category": "intl",
-   "lang": "en",
-   "summary": "",
-   "image": null
-  },
-  {
-   "title": "電價拍板凍漲 油價上限33.9元",
-   "source": "旺得富理財網",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE56a01NVDFlWXhCdWJaWWNZYXRPSnNzazRvTF84VVQ3ZXNpSzFrSUxldmRqR3lMWUkwczEyQU1lYlpZX19PWXJGNmF5QXQ3UjRxVnBuRnBkQnNoZ0R0U3E1eURWMDg0d2hBY0E?oc=5",
-   "time": "2026-12-17T04:32+08:00",
-   "category": "power",
-   "lang": "zh",
-   "summary": "",
-   "image": null
-  },
-  {
-   "title": "台電獲711億補貼電價雙凍- 財經要聞- 工商時報",
-   "source": "中時新聞網",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5pcVJBalctUVZMVGtXTDlmZW1yS1haSGJlS3BkV25nUndYZVo5RkJ6ZURGTjItNVY3Vnkwblc0R3pBRUIwUGQ4SVJMd3Rrd2dZeGp3R2pMYkp4c09EaGpOQjhqZG80bl9xek04?oc=5",
-   "time": "2026-12-17T04:10+08:00",
-   "category": "power",
-   "lang": "zh",
-   "summary": "",
-   "image": null
-  },
-  {
-   "title": "We Are at a Reliability Crossroads",
-   "source": "PJM Inside Lines",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Qc2VuZkt1ZVQxb2huOUMtMDRuTXhJbFNDZlByMmlXWllrZGJRZG41eGVKREVfdTdmbDVaVjQweVRWTXZkM2djdktWbWZacUNDMGFWaWszVWh2amdKaWd4T3BuM0o4TFVreVYxaHhtdng?oc=5",
-   "time": "2026-12-17T03:53+08:00",
-   "category": "intl",
-   "lang": "en",
-   "summary": "",
-   "image": null
-  },
-  {
-   "title": "Texas Approves Chevron Power Plant for Microsoft Data Center",
-   "source": "Bloomberg",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVTdBSjZLS3Y0c0Q2UzJYUEcyLXNwcW5Vbk96aFRGRDJPNFdLaWZBcThxY0c5UFkzcVY2S3IxZTRBN09jWW1LdkZlQXY0M0pxVU5fMGNyRVVYSGlUNnh0dWF6ZmRKY3kwY2tkTF9VUGc2MzdkT180eVlGSUZPWHpleGtGZ1hFbE0tTXNWNEtkNV91LWVTemNUUC05emwxZVhSSXpVQ2R4ZmM3V0x2Si1wQg?oc=5",
-   "time": "2026-12-17T03:33+08:00",
-   "category": "intl",
-   "lang": "en",
-   "summary": "",
-   "image": null
-  },
-  {
-   "title": "民生工業電價連3凍 低用電戶2028前不漲價",
-   "source": "卡優新聞網",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Wb2phNTNIUjJHTDhYM1puWG1CR3IteVdIeHRCMmZTenQ1eVlRN0pXVW9aUUQ5QzlOckFZM2MtelJPOWZCNnQwTWxKd05Sd2FnaWZJMzJ6MVhydw?oc=5",
-   "time": "2026-12-17T03:24+08:00",
-   "category": "power",
-   "lang": "zh",
-   "summary": "",
-   "image": null
-  },
-  {
-   "title": "美國最大電網PJM今年20度動用緊急措施批發電力成本增四成| 優分析",
-   "source": "LINE TODAY",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1hSnUwLXpsNDYyd1c3ejVmeWhYdmtFeFdlT2NsUldYbi1WWnlHcDQxSjh5cnBqYUQ5empEVHJhLUwyWC1sYV9uTEt1OTd1dzliX2VBd3RR?oc=5",
-   "time": "2026-12-17T03:20+08:00",
-   "category": "aidc",
-   "lang": "zh",
-   "summary": "",
-   "image": null
-  },
-  {
-   "title": "民生、工業電價全面凍漲！台電獲711億元預算撥補 今年有望不虧損",
-   "source": "UDN",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1DZnNRRE9CZ1RYTWk3eUY2UkdXVThnNWlGZkEwdnRXdHJUUXQyNS03UDZXRWpRdWhCWWNsZUxuNnBnRGFMVUZDT0VQTWFqcXli0gFWQVVfeXFMT3BXV2dFZFNqaDVmV2t3aWFObXJNVVF1cnBfbkFUX2tUa1pFbVNoZXduOE9jZkZjUTNicDFJMHNwdVhjZzZ3b0xmVUZwY2llTk9zTnYtSHc?oc=5",
-   "time": "2026-12-17T03:14+08:00",
-   "category": "power",
-   "lang": "zh",
-   "summary": "",
-   "image": null
-  },
-  {
-   "title": "台電獲711億補貼電價雙凍- 日報",
-   "source": "工商時報",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBJWDRhUy1CT1JJeXE1S0plbHFEN3FOYWFVNWhEQVVRZ24wZUdfTU1BTk41QXJpMWNrNlVMcUhhOWFSU2NMWkcwTWpwNU9NbEptOUhZYTctNlk2WExWNkI0?oc=5",
-   "time": "2026-12-17T03:00+08:00",
-   "category": "power",
-   "lang": "zh",
-   "summary": "",
-   "image": null
-  },
-  {
-   "title": "Pritzker joins bipartisan call to reform power grid operator ‘in crisis’",
-   "source": "Crain's Chicago Business",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPb25VN2RxVEp4RGRiVUhqMXRINkxRRUxfYWxXTkVweXhvYWMxLW1Eb0FMbGZGSWRBRDZ6ODdpVHlzMlFtMm53SXUyUzROUTBibnhHV0Q0SkRub2RyVmstbGtMczFXLXBCT0hkVVVkLTdIeXB2NEZVSkNKdXNjRDc2dg?oc=5",
-   "time": "2026-12-17T01:57+08:00",
-   "category": "intl",
-   "lang": "en",
-   "summary": "",
-   "image": null
-  },
-  {
-   "title": "Pritzker joins bipartisan push to overhaul power grid",
-   "source": "Crain's Chicago Business",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPb25VN2RxVEp4RGRiVUhqMXRINkxRRUxfYWxXTkVweXhvYWMxLW1Eb0FMbGZGSWRBRDZ6ODdpVHlzMlFtMm53SXUyUzROUTBibnhHV0Q0SkRub2RyVmstbGtMczFXLXBCT0hkVVVkLTdIeXB2NEZVSkNKdXNjRDc2dg?oc=5",
-   "time": "2026-12-17T01:57+08:00",
-   "category": "intl",
-   "lang": "en",
-   "summary": "",
-   "image": null
-  },
-  {
-   "title": "Democrats want to tax AI data centers' power use as household utility bills rise",
-   "source": "CBS News",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE00cmZSNlR5OU5xWmdTSTRobDVubVNSRERiaElDVHRrRWZmSXM4U1M3QVNjQTcwWnJVelZERkJFTFNfUW5ZVW9zMlhEYVp0UjduYXQ5ZHZCNEYtNGZqYzNDUm5CYXM2QzIwMUtfSHYzRHkxc2lsekhVTlFNRHk?oc=5",
-   "time": "2026-12-17T01:51+08:00",
-   "category": "intl",
-   "lang": "en",
-   "summary": "",
-   "image": null
-  },
-  {
-   "title": "天然氣存量9.8天是預估不是實測 法定11天怎麼算、存在哪、從哪買一次看懂",
-   "source": "報新聞 Mega News",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPLWQ2cHQ3UXUyRGVWanNsYzE1Tzl6LV8wYkZVdl9vYXQ0Y3JyWHFRSnVyNy1obWNMYjJFdUZxZ2xRcFJ3ZTg4WmRYMmN2RkVCS2tYUjRBNXNqTnV3WDVicDlLYW90SkROaENTOE5LbW9NeHNDSWdIeEFiSEE5UUlqTVN5V3lfeE1seERV?oc=5",
-   "time": "2026-12-17T01:40+08:00",
-   "category": "gas",
-   "lang": "zh",
-   "summary": "",
-   "image": null
-  },
-  {
-   "title": "天然氣存量幾天才夠 蔡明彥：天數越多越好",
-   "source": "報新聞 Mega News",
-   "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxOb1pnWTczZmVJRWNDWkNacGNsV3hCakZhU0NROEZtbDdoWHl6RWc1YW02a05ZOVZsYjFlcFdwaW1UTnZ2U1lBVzhreWJWbzBWTEFCbC1tV3dYdjNPem9qS3JMcFdQNVo2UTVYQUM0TDFRSzFxRURhcDFWeUN4ckVFU05oaFh3STNjQlh5X3U3T29OMXYwZXRHYXM3bnl5WXFnSUhDdXc1dTl0dDJTOC1fMGoyeGNNLWhJd0R6c3BPTTkxbnlUeERLRjdZaURrc1A3SDZ6QTREOW5BbzVvOHRwQkQ4RUZ4bUdEY09pZlUzOGV0c0FLOHZObDd6U0lqcUJ1Q09Rc2JSdnJCTmtrdUxpeG9IUVlsdzBtUHVLelpXWWprTG1qRnd3YTY5czBTM2kyVnBFTnhSRngzd0JUb1E4cEppdGFNcG5DNzlCdGItZw?oc=5",
-   "time": "2026-12-17T01:26+08:00",
-   "category": "gas",
-   "lang": "zh",
-   "summary": "",
-   "image": null
-  },
-  {
-   "title": "How Thermal Energy Systems–Including CHP Microgrids–Can Benefit Data Centers and Neighboring Communities",
-   "source": "Microgrid Knowledge",
-   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOcG4tUXgweDI1Yi1BeV9XaWNadkh5TFpUeHMzc0pYeUhNTjU3eTAyUDBUSTlvTGp4Q21qSk5oNjM5V01ORVNlS0VlQjloT1plWlZ1a1ZnU1c3bUE4Um9qMm44UGdCd3VTbDJoT183LWhPMWxJMUc0S3BZaVVURVMxUnkzeEFmZmJBbzJLQnN3MWlhUlY1Z3BPUmljUDZhQVNrVG5MYXgyWXRtdVBMMnUyLVJVYnAyM3lQME8tTWlQdzdLd2FGVmlucDRzcnZldjNybzVrZXI0UkN0S3p4R014YlM1aEFqb3JRYnpETFdfY1EybFRTR0Y3WDJXMmR2ODh4dkpvZENXRQ?oc=5",
-   "time": "2026-12-17T00:27+08:00",
-   "category": "intl",
-   "lang": "en",
-   "summary": "",
-   "image": null
-  },
-  {
-   "title": "EV charging is a market-driven tool that can strengthen the grid as power demand rises: EVgo CEO",
-   "source": "Utility Dive",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSVZkaUVqRWt4c3J3eVRBczN1UlVFalhUZ2ZlUXQxN1RUd1A3QkJSNWN6dC1pdU5VcEhyaUF5eEFRaVB5aGhKT1R4dDNTRlFFN0NCdFNpRDBTaXo4NXVxWFR6WUVGRTVYaWdoTXFPckFyOWYxdmFoWGtTVENHaVNmTXl1SEdWOENzZFc3VnA5RzllZDFkRTVzRk11TFk4dXFwaV9TZjkyUUdZemZySElqWFVSbFg?oc=5",
-   "time": "2026-12-17T00:22+08:00",
-   "category": "intl",
-   "lang": "en",
-   "summary": "",
-   "image": null
-  },
-  {
-   "title": "2026十大綠能新聞NO.1：陽台插電就能賺，德國120萬戶瘋搶微型光電，家戶變身能源工廠",
-   "source": "未來城市＠天下",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE92QzFEekdxVlZoeFRrb2RBTmFBcVU0cnBGNkZzOVpMRzEwZmRLM0lsZHlKN2I4RmdfTTlMelFWeTcyRDFya3hMemRnWnBqSTBfYlVv?oc=5",
-   "time": "2026-12-17T00:00+08:00",
-   "category": "renewables",
-   "lang": "zh",
-   "summary": "",
-   "image": null
-  },
-  {
-   "title": "經部拍板 民生、工業電價凍漲",
-   "source": "UDN",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBLalBUZXFQZVR2MjRTZXZIQXFZR0Q1TkhkOHVaVUxVY2RwdDJaQzZiVFdUdjJMSzhoRGRnaHN0Z1J4TV9tQjNfYXFIbzhrX3FL0gFWQVVfeXFMTzBpaU1QYzRtMDZXOVpuVXQ1LVdzenZzWlE5Y2JWdXpIeEZmWGFDalA5YnFESkJuT2dZWnhfeWMwUDVFZnFKNDNuWFhKRkxuQ3hCbEZzcWc?oc=5",
-   "time": "2026-12-17T00:00+08:00",
-   "category": "power",
-   "lang": "zh",
-   "summary": "",
-   "image": null
-  },
-  {
-   "title": "US DOE awards $19.1m in funding to advance AI-powered grid interconnection technologies",
-   "source": "Data Center Dynamics",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeE1Yc3VENjlSWFJUYUlndW5Ba2ZMbWpuYVUtOWNmUTVTLWZhOFpLTk5sTlFqZ0VyUWdxTWR0RUVYdGw0MDNjUlV0RGNmUjlJZEtxUklzd0ZCZDdnNThZd2JrUWZUdlZvakJvenRCTkZTS0RZeGo2SWVrbGtMMTBDQWZYYVBWRTNUNlpSN2FyZnYzVEJLcVgzZkNRMTdoZ2FoSFdYU1NTT0RxUnlBVVBNQnFhSFVidlFUdVBUR2pGRG9DX19fdkRZNg?oc=5",
-   "time": "2026-12-16T23:42+08:00",
-   "category": "intl",
-   "lang": "en",
-   "summary": "",
-   "image": null
-  },
-  {
-   "title": "電價達美中兩倍 摩根大通示警能源成本正削弱歐洲競爭力 - 商傳媒",
-   "source": "商傳媒 - SUN MEDIA",
-   "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxQTEJVcVJJUVNvQTdnczdTcENKb1hqZmVZOUlSQmdOcDRQaDVRY1BteTRJSzc3aXIzWlE3aHBtanV1QldmR3FrV1pPLTMzZ3MwaXhUSF96UEtYSzZPSFN6WTJMclg5c2s5Zk14SkltOWtBNHh0cFU5OVNtVFhUdWJwU2ctRHRCSjNnYUdleERVem1zcjdxQU94azlXMFE3OEVJNi1ENTE4d29WbzRmVUFUY2VVMjJHWWVhUTZmSjMtLU9BR1Y4OU1CUDBzZkVLUVpuSmpaRWdiT1JOYkFjQmlxRVd4eXVVcC1tZ1AyTjVhTDZnbGUwUmVqQ2JWTmJ4MFVWYXNqNkdRNGg4V1lsRlg3VWxIWFJUTWpZU3hOTHMxaFI2VEZYWEthUzhJOW4yNzFFMzVKOUg1YUlucTY4aExxOUhUM01RWlp4QlRyTTV0bHRTN1pQSU50SFdBb0MxNDRSVkZrbTUzM1hkSFpaUGtKNHMtd2E1dmo2bFExeExGS1ZXNUt1bW5YNG1wakEwX1E?oc=5",
-   "time": "2026-12-16T23:15+08:00",
-   "category": "power",
-   "lang": "zh",
-   "summary": "",
-   "image": null
-  },
-  {
-   "title": "施耐德電機攜手喬治亞理工 攻電網現代化與AI能源管理",
-   "source": "Yahoo股市",
-   "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxQUEdVc1RPV0lDclZDRDlTc1VPMjJkMFY5cGVxeF9lcHRycEI0VkZGS0pVdkZMcW50Tmd2VVpneFI1MWhVR2doa3N6MUREMFBnYllVdG9zRGpYMUdIVmh3Umc5OUhWVzFpMWRYTGRhcEhhZEp6STlvUGpJZm95cDlKLUl2S1hsdHhmYW9UUGV6UFZvU19acXpmTm5PRWxpTDhqQ1BCMzFSY2ROY2xVbVNiVE85TG42VG9GUTlaaDBRV05kNWhtNERRRXdPOWh5SnNXWnJ4ZW8wV013cFNRb3lVa0tENWtPdWk2eV9VWVljT0RFaG9DaDlJUTVaWjJETFVNb2dzWUxoMGR6S1Z0NHNxaXJfQXNwaW1CcHdUVXljSnNZbHhrSzF6em5SbHNDXzN4czhQaWFzbFA1M1A5ZVh1UzVENy15dEluX2duUkpRNUJIS3l1SnUtOXcta0ZLaUFodTlPbFVQTVhwVVk1a1U1Uk5Vdw?oc=5",
-   "time": "2026-12-16T23:03+08:00",
-   "category": "power",
-   "lang": "zh",
-   "summary": "",
-   "image": null
-  },
-  {
-   "title": "BAAJA meets AI demand without breaking the grid — now let’s make it create affordability",
-   "source": "Renewable Energy World",
-   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNY1lYUGVlS2hRTTA5YnF2aFpKekVjWUNWM2sxVVJqWUpqNVFQenp0dldGMzljV1FqandqbG82VWtFbGZxbm9PdWlHcTM2SFA0MTFGM183V2lScXczQnNfbGo1X1k1YWNJb3BwUmxCX1NWV0dXTktnWm9fVE1SU29udGREUEdVMUxoNFF0akQ0Y2l0V2xGZTBYeUJ4azdaR3E5UGZWLWRkLU4zNE1IenIxbWVTZkxEWlR5VGxSOUxDenk1ZkRONVZUUkJvVDVtcVVOYUZYcVdROGlpdXlwVGtERE9zeWlxR0ZZZ1VwNmNGWkJ5TFE?oc=5",
-   "time": "2026-12-16T22:57+08:00",
-   "category": "intl",
-   "lang": "en",
-   "summary": "",
-   "image": null
-  },
-  {
-   "title": "Op-Ed: Congress Took on Data Center Costs. What About Past-Due Electric Bills?",
-   "source": "Joint Center",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQX2FhOG12ZUszaDhibmF6RzEtTVdEcFBlV2RnSGZURHR2NG9vMmw1bkdxcWVKM3UtWGJHMzlseV9NUW15MkFiTDVlVHRWYUdpVFc4ZkxXSF9ocUdMeklKMGFURVQtVGFlalp5S3lMZmNJUTRZSTlhc1pVN0J0TFljTV9RZ0pNdzNqSUg3ZFZhVTFfcVFEUUw5UDluOHBzVUVHd2c?oc=5",
-   "time": "2026-12-16T22:36+08:00",
-   "category": "intl",
-   "lang": "en",
-   "summary": "",
-   "image": null
-  },
-  {
-   "title": "美議員提案對AI資料中心用電課稅 逾500MW每度擬徵20美分",
-   "source": "優分析 UAnalyze",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1QX29sbFQwa0JQb1NVY3JGeUxXX1haVHJtSEZ3ajNjLWJuQndGUHlJWGpLYjVzbWl2WU9DbWFlTGxPN25LU0ZKeXREbFE4bm1IcGhMQzl3?oc=5",
-   "time": "2026-12-16T22:18+08:00",
-   "category": "aidc",
-   "lang": "zh",
-   "summary": "",
-   "image": null
-  },
-  {
-   "title": "We already live in a data center economy. Now build the power to match",
-   "source": "Fortune",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQR0c2R0Z6NWR4cGNDRHBNV0pEVzF1aTIwc0JlQ0pvNG1XaE5tSnlZZVY0TWdYZmFZUGhKZlktS1duLS1aN2ZPeHpXaWtsREJVUHFtd19Qbmp1SUphLVpVT0pmT0xkcEQ0MlhKeUd6ODFYdVozUk5mTER3NkZpY2tuLUNIV0NrYVk?oc=5",
-   "time": "2026-12-16T21:30+08:00",
-   "category": "intl",
-   "lang": "en",
-   "summary": "",
-   "image": null
-  },
-  {
-   "title": "到2028年1月前民生電價將凍漲？經濟部表態支持",
-   "source": "UDN",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9SRUhPempQcmdDcC1wQTRCdmx5bXZVY0ZpS0tPV1docENwa0x2VzQ2eE84RDdYdDQ5Y1RPVTNvQ0tlTnQ3eEcwZ3BrMHh3bFNK0gFWQVVfeXFMUFJpbWZjSFc4dC1Mdm9yNG9iMlZNUHFQZzNUaXNOc2ZrZzV0UkU5MXlKTmxKMS1mVjU3dTdaZmduOVhRTmV6VG83Q1dRY3ZOZU00WW5RWHc?oc=5",
-   "time": "2026-12-16T20:46+08:00",
-   "category": "power",
-   "lang": "zh",
-   "summary": "",
-   "image": null
-  },
-  {
-   "title": "經濟部凍漲明年民生電價產業電價是否調整四月檢討- 其他",
-   "source": "旺得富理財網",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA2TFNJa2Nic2FtNkQ0bThuU1lXOVFtLU9Iel9lWVdRMGFLaUU3NDJvUTFjcklYX2hJYWYxNGVOQnZHMk5vVlRPbXZ5REFiNGI3NU9SZ0NZa0VrSjUxMDdMd3JGUGlLRDBuUnc?oc=5",
-   "time": "2026-12-16T20:27+08:00",
-   "category": "power",
-   "lang": "zh",
-   "summary": "",
-   "image": null
-  },
-  {
-   "title": "【新聞稿】CREA研究報告作者回應台電質疑",
-   "source": "公民行動影音紀錄資料庫",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE42TGJJRGxWZmVfZ0VDVjhWc1A4bTBrWnk4ZVRIUzRfV1BfaHV2ODFvRzlDMTk0TEcxWE1OSEpKeERtOXJaSWFsYTVtVUJyVkoydVFv?oc=5",
-   "time": "2026-12-16T19:51+08:00",
-   "category": "power",
-   "lang": "zh",
-   "summary": "",
-   "image": null
-  },
-  {
-   "title": "電價凍漲環團：不利能源轉型盼檢討| 生活",
-   "source": "中央社 CNA",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1hamRWSkRRa2d5TnNqdmtmUFM0RllQVV9BY0lrbUluRGMtUnAzVXgxV2tvQld4OGNrT19HQXlCN1h1S192NV9CUTA1NERQZ0pjblNyVlkyWkYzV3d2eUVR?oc=5",
-   "time": "2026-12-16T19:33+08:00",
-   "category": "power",
-   "lang": "zh",
-   "summary": "",
-   "image": null
-  },
-  {
-   "title": "Your Data Center Is Out of Power. Is It Really Out of Capacity?",
-   "source": "Data Center Frontier",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZHluWkNuU3Azb2dJUDVISjhoWVpWYjBBVXhveHR2VDh1RXF3SHJxbkQ2c0dtd3dPZk5LV093cmgxZkNLZUwzOElXb2NxdTU3aVVvblI1ZVNGQnR4MWxKUkg1WDRKV1dBdnRDc1VRQUFnNWloc0V0Z1JXUlRvaDhweE1GZzBzYmVzY3g4dUlYT1N3RS1PekQwdndVOHVIc0NMX1RXQVhPdGlmS3dwMDFibTJTRUp0amVYcGplbXhEUDg?oc=5",
-   "time": "2026-12-16T19:26+08:00",
-   "category": "intl",
-   "lang": "en",
-   "summary": "",
-   "image": null
-  },
-  {
-   "title": "經部召開第3次電價審議會 終拍板今年下半年電價不調整",
-   "source": "台灣好新聞",
-   "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxQOFh5UXczNlk4ZldvVkZqaVh5R1owcnFhOUFjNVRRREdmM2FzcjE2Q3VybFVWa2lvUHhOZWlnV0FwUjF3akUwUEZZOENLcG5IaEJlbU5hRlh3Mi1tcEtxZE5HYXIySlFXb08wQmprU1dEemczendtbDVCdVk0dzYwUTAzUDlCMFkzUldqTDRLUFlOc3N4V3VkUWw4RnRMNVFIV2FTUlh0bU1JbDhseVo1M0lMazgzZ0lPdVV5R2ZPQUFkRV9YLWZ0SnZacDlNRFpwSi1lcmItXzNOQ29LM1FlcGc2MVNqRkNteVFqNGFDY18zNjJQOFJkY3U0TnNMamNIYW9HLUUwMFM3Slp1cmRkZFlVM0NKZnhGS3dzYzljZ21sSkZoaWx5REtLZkZCTjdfcF9iNHRTdTRvYkc2c21odXRoU21HZWJ5bHNsYmVXM0JwbkI2MmFGQjJKamF2TGJ6UjlSYWw2UWZMT3JnR1JzODI5NA?oc=5",
-   "time": "2026-12-16T19:24+08:00",
-   "category": "power",
-   "lang": "zh",
-   "summary": "",
-   "image": null
-  },
-  {
-   "title": "Regulators imposing rules for data centers hoping to connect to Colorado’s largest power provider",
-   "source": "The Denver Post",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPLTlpRmlsZ29CV2JWT2c4WTQyLWJmN18zNFFPYzQ1XzJraHFEZ083S29QU3I5MHNxZmQtZnlMNEF4WVVqTGU4emtRNXBIcVUyazFRRHYzR3V6dTdkYWh4R0ZmVlZ3UXpHZWdybUVmQ0NnOVFNQnZjOWVVTjA5cjBIeTNtYlU1SzVDZGxZ?oc=5",
-   "time": "2026-12-16T19:00+08:00",
-   "category": "intl",
-   "lang": "en",
    "summary": "",
    "image": null
   }

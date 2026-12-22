@@ -55,17 +55,17 @@
    "last_sample": "2026-11-27 10:00"
   },
   "2026-12": {
-   "samples": 43,
+   "samples": 44,
    "sum_gen_mw": {
-    "gas": 580843.6,
-    "coal": 258336.7,
-    "cogen": 38347.4,
+    "gas": 593503.6,
+    "coal": 263765.1,
+    "cogen": 39162.7,
     "solar": 56560.7,
-    "wind_onshore": 78491.0,
-    "wind_offshore": 22347.9,
-    "hydro": 10023.7,
-    "storage": 16076.1,
-    "other_re": 1645.3
+    "wind_onshore": 80290.7,
+    "wind_offshore": 22786.0,
+    "hydro": 10242.6,
+    "storage": 16520.0,
+    "other_re": 1683.4
    },
    "cap_mw": {
     "gas": 23606.2,
@@ -75,10 +75,10 @@
     "wind_onshore": 3279.4,
     "wind_offshore": 907.7,
     "hydro": 2115.7,
-    "storage": 3469.8,
+    "storage": 3470.4,
     "other_re": 68.0
    },
-   "last_sample": "2026-12-22 16:50"
+   "last_sample": "2026-12-23 00:40"
   }
  }
 }
